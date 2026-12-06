@@ -1,0 +1,15 @@
+- degree: BS in Computer Engineering
+  time: 2021 - 2025
+  image: /img/education/usc.webp
+  image_max: 60
+  description: >
+    University of San Carlos<br>
+    <span class="u-ld-contrast">Cum Laude Graduate</span>
+
+- degree: High School
+  time: 2013 - 2017
+  image: /img/education/hsst.webp
+  image_max: 60
+  description: >
+    Holy Spirit School of Tagbilaran<br>
+    <span class="u-ld-contrast">High Honors Graduate</span>

@@ -1,0 +1,46 @@
+# Site settings
+name: John Ivan Diaz
+title: John Ivan Diaz
+description: Software Engineer (AI/ML)
+url: https://johnivandiaz.github.io
+baseurl: ''
+
+logo: /img/headshot/headshot-light.webp
+headshot-light: /img/headshot/headshot-light.webp
+headshot-dark: /img/headshot/headshot-dark.webp
+linkedin: https://www.linkedin.com/in/diazjohnivantuyor
+email: mailto:diazjohnivantuyor@gmail.com
+resume: /resume/JohnIvanDiaz-Resume.pdf
+
+social:
+  # - title: resume
+    # url: /resume/JohnIvanDiaz-Resume.pdf
+  - title: linkedin
+    url: https://www.linkedin.com/in/diazjohnivantuyor
+  - title: github
+    url: https://github.com/johnivandiaz
+  - title: email
+    url: mailto:diazjohnivantuyor@gmail.com
+
+# Build settings
+markdown: kramdown
+
+exclude:
+  - 'Gemfile'
+  - 'Gemfile.lock'
+  - '*.gemspec'
+  - 'README.md'
+  - 'node_modules'
+  - 'build'
+  - 'gulpfile.js'
+  - 'package.json'
+  - 'vendor'
+
+keep_files:
+  - 'CNAME'
+  - '.git'
+  - '.gitignore'
+
+plugins_dir:
+  - jekyll-minifier
+  - jekyll-sitemap

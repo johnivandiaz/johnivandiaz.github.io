@@ -1,0 +1,34 @@
+programming_languages:
+  - item: Python
+  - item: Java
+  - item: C
+  - item: SQL
+  - item: MATLAB
+
+machine_learning_tools:
+  - item: TensorFlow
+  - item: Keras
+  - item: PyTorch
+  - item: Scikit-Learn
+  - item: Computer Vison
+
+generative_ai_tools:
+  - item: LLM
+  - item: LangChain
+  - item: ChromaDB
+  - item: RAG
+  - item: Prompt Engineering
+
+data_management:
+  - item: BigQuery
+  - item: Apache Beam
+  - item: Dataflow
+  - item: Pub/Sub
+  - item: Artifact Registry
+
+other_technologies:
+  - item: GCP
+  - item: Vertex AI
+  - item: Kubernetes
+  - item: Docker
+  - item: Git/GitHub

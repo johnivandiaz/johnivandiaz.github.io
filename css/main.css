@@ -1,0 +1,4005 @@
+@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-Light.eot);src:url(../fonts/apercu/Apercu-Light.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-Light.woff2) format("woff2"),url(../fonts/apercu/Apercu-Light.woff) format("woff"),url(../fonts/apercu/Apercu-Light.ttf) format("truetype"),url(../fonts/apercu/Apercu-Light.svg#Apercu-Light) format("svg");font-weight:300;font-style:normal}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-LightItalic.eot);src:url(../fonts/apercu/Apercu-LightItalic.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-LightItalic.woff2) format("woff2"),url(../fonts/apercu/Apercu-LightItalic.woff) format("woff"),url(../fonts/apercu/Apercu-LightItalic.ttf) format("truetype"),url(../fonts/apercu/Apercu-LightItalic.svg#Apercu-LightItalic) format("svg");font-weight:300;font-style:italic}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-Regular.eot);src:url(../fonts/apercu/Apercu-Regular.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-Regular.woff2) format("woff2"),url(../fonts/apercu/Apercu-Regular.woff) format("woff"),url(../fonts/apercu/Apercu-Regular.ttf) format("truetype"),url(../fonts/apercu/Apercu-Regular.svg#Apercu-Regular) format("svg");font-weight:400;font-style:normal}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-Italic.eot);src:url(../fonts/apercu/Apercu-Italic.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-Italic.woff2) format("woff2"),url(../fonts/apercu/Apercu-Italic.woff) format("woff"),url(../fonts/apercu/Apercu-Italic.ttf) format("truetype"),url(../fonts/apercu/Apercu-Italic.svg#Apercu-Italic) format("svg");font-weight:400;font-style:italic}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-Medium.eot);src:url(../fonts/apercu/Apercu-Medium.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-Medium.woff2) format("woff2"),url(../fonts/apercu/Apercu-Medium.woff) format("woff"),url(../fonts/apercu/Apercu-Medium.ttf) format("truetype"),url(../fonts/apercu/Apercu-Medium.svg#Apercu-Medium) format("svg");font-weight:500;font-style:normal}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-MediumItalic.eot);src:url(../fonts/apercu/Apercu-MediumItalic.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-MediumItalic.woff2) format("woff2"),url(../fonts/apercu/Apercu-MediumItalic.woff) format("woff"),url(../fonts/apercu/Apercu-MediumItalic.ttf) format("truetype"),url(../fonts/apercu/Apercu-MediumItalic.svg#Apercu-MediumItalic) format("svg");font-weight:500;font-style:italic}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-Bold.eot);src:url(../fonts/apercu/Apercu-Bold.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-Bold.woff2) format("woff2"),url(../fonts/apercu/Apercu-Bold.woff) format("woff"),url(../fonts/apercu/Apercu-Bold.ttf) format("truetype"),url(../fonts/apercu/Apercu-Bold.svg#Apercu-Bold) format("svg");font-weight:700;font-style:normal}@font-face{font-family:Apercu;src:url(../fonts/apercu/Apercu-BoldItalic.eot);src:url(../fonts/apercu/Apercu-BoldItalic.eot?#iefix) format("embedded-opentype"),url(../fonts/apercu/Apercu-BoldItalic.woff2) format("woff2"),url(../fonts/apercu/Apercu-BoldItalic.woff) format("woff"),url(../fonts/apercu/Apercu-BoldItalic.ttf) format("truetype"),url(../fonts/apercu/Apercu-BoldItalic.svg#Apercu-BoldItalic) format("svg");font-weight:700;font-style:italic}html{-webkit-box-sizing:border-box;box-sizing:border-box}*,:after,:before{-webkit-box-sizing:inherit;box-sizing:inherit}::-moz-selection{background:#ffdc00}::selection{background:#ffdc00}body,html{margin:0;padding:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;background-color:#fff;color:#444452;font-family:Apercu,"Source Sans Pro",system,system-ui,-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;line-height:1.5;width:100%}body.night,html.night{background-color:#171c28;color:#afafbf}body.night ::-moz-selection,html.night ::-moz-selection{color:#36363c;background:#ffdc00}body.night ::selection,html.night ::selection{color:#36363c;background:#ffdc00}body.night .switch-wrapper .sun,html.night .switch-wrapper .sun{background:url(../img/switch/sun-white.svg) no-repeat center;background-size:100%}body.night .switch-wrapper .moon,html.night .switch-wrapper .moon{background:url(../img/switch/moon-white.svg) no-repeat center;background-size:100%}body.night .experience .job__time,body.night .footer__copyright,body.night .intro,body.night .skills .skillz__category__label,body.night .status,body.night a,body.night strong,html.night .experience .job__time,html.night .footer__copyright,html.night .intro,html.night .skills .skillz__category__label,html.night .status,html.night a,html.night strong{color:#e7e7e7}body.night .section__content .underline-link:after,html.night .section__content .underline-link:after{background:#e7e7e7}a{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;text-decoration:none;font-weight:700;color:inherit}ul{list-style:none;padding:0;margin:0}svg{width:100%;height:100%;fill:currentColor}img{max-width:100%;vertical-align:middle}strong{font-weight:700;color:#36363c}.emoji{display:inline-block;vertical-align:text-top;background-size:contain;background-repeat:no-repeat;background-position:center}.section{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;padding:100px 170px}@media screen and (max-width:1280px){.section{padding:100px}}@media screen and (max-width:1024px){.section{padding:50px}}@media screen and (max-width:768px){.section{display:block}}@media screen and (max-width:480px){.section{padding:50px 35px}}.section__title{-ms-flex-negative:0;flex-shrink:0;width:200px;margin-right:70px;color:#007bff;text-transform:uppercase;text-align:right;font-weight:700;letter-spacing:2px}@media screen and (max-width:1024px){.section__title{margin-right:50px}}@media screen and (max-width:850px){.section__title{width:150px}}@media screen and (max-width:768px){.section__title{text-align:left;width:auto}}.section__content{font-weight:300;font-size:1rem;width:100%;max-width:650px}@media screen and (max-width:768px){.section__content{padding-top:30px;padding-left:50px}}@media screen and (max-width:480px){.section__content{padding-left:30px}}.section__content p{margin-top:0;margin-bottom:25px}.section__content .underline-link{position:relative;display:inline-block}.section__content .underline-link:after{position:absolute;top:100%;left:0;width:100%;height:1px;background:#36363c;content:'';opacity:0;-webkit-transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,transform .3s;transition:height .3s,opacity .3s,transform .3s,-webkit-transform .3s;-webkit-transform:translateY(-5px);transform:translateY(-5px)}.section__content .underline-link:focus:after,.section__content .underline-link:hover:after{height:2px;border-radius:3px;opacity:1;-webkit-transform:translateY(-2px);transform:translateY(-2px)}.arrow-link{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;font-weight:700;display:inline-block;background-color:transparent;white-space:nowrap}.arrow-link:after{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;position:relative;bottom:2px;margin-left:15px;content:'';background:url(../img/arrow.png) no-repeat center;background-size:100%;width:15px;height:15px;display:inline-block;vertical-align:middle}.arrow-link:hover:after{-webkit-transform:translateX(7px);transform:translateX(7px)}.small{font-family:Inconsolata,monospace;font-size:.85rem;display:inline-block;margin-top:15px}.small:after{display:none}#top-button{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;background:0 0;border:none;outline:0;width:40px;position:fixed;bottom:25px;right:10px;cursor:pointer;display:none}@media screen and (max-width:1024px){#top-button{bottom:20px;right:7px;width:35px}}@media screen and (max-width:480px){#top-button{bottom:15px;right:3px}}#top-button:focus,#top-button:hover{-webkit-transform:translateY(-10px);transform:translateY(-10px)}#top-button img{width:100%}.waypoint{opacity:0;-webkit-transform:translate3d(0,20px,0);transform:translate3d(0,20px,0);-webkit-transition:opacity .6s cubic-bezier(.694,0,.335,1),-webkit-transform .6s cubic-bezier(.694,0,.335,1);transition:opacity .6s cubic-bezier(.694,0,.335,1),-webkit-transform .6s cubic-bezier(.694,0,.335,1);transition:opacity .6s cubic-bezier(.694,0,.335,1),transform .6s cubic-bezier(.694,0,.335,1);transition:opacity .6s cubic-bezier(.694,0,.335,1),transform .6s cubic-bezier(.694,0,.335,1),-webkit-transform .6s cubic-bezier(.694,0,.335,1)}.in-view{opacity:1;-webkit-transform:translateZ(0);transform:translateZ(0)}.switch-wrapper{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;position:absolute;top:20px;right:30px}@media screen and (max-width:480px){.switch-wrapper{top:10px;right:20px}}.switch-wrapper .moon,.switch-wrapper .sun{width:17px;height:17px}.switch-wrapper .sun{background:url(../img/switch/sun.svg) no-repeat center;background-size:100%}.switch-wrapper .moon{background:url(../img/switch/moon.svg) no-repeat center;background-size:100%}.switch-wrapper .toggle-wrapper{margin:10px}.switch-wrapper .toggle-wrapper #switch{height:0;width:0;visibility:hidden;position:absolute}.switch-wrapper .toggle-wrapper #switch:checked+label{background:#bae67e}.switch-wrapper .toggle-wrapper #switch:checked+label:after{left:calc(100% - 3px);-webkit-transform:translateX(-100%);transform:translateX(-100%)}.switch-wrapper .toggle-wrapper label{cursor:pointer;text-indent:-9999px;width:45px;height:25px;background:grey;display:block;border-radius:100px;position:relative}.switch-wrapper .toggle-wrapper label:after{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;content:'';position:absolute;top:3px;left:3px;width:19px;height:19px;background:#fff;border-radius:100%}.intro{padding:120px 100px;height:100vh;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-ms-flex-pack:distribute;justify-content:space-around;max-width:1440px;margin:0 auto}@media screen and (max-width:630px){.intro{padding:120px 70px}}@media screen and (max-width:550px){.intro{padding:120px 50px}}@media screen and (max-width:480px){.intro{padding:70px 50px}}.intro__hello,.intro__tagline{font-size:2.5rem}@media screen and (max-width:1024px){.intro__hello,.intro__tagline{font-size:2.25rem}}@media screen and (max-width:768px){.intro__hello,.intro__tagline{font-size:2rem}}@media screen and (max-width:550px){.intro__hello,.intro__tagline{font-size:1.75rem}}@media screen and (max-width:360px){.intro__hello,.intro__tagline{font-size:1.5rem}}@media screen and (max-width:330px){.intro__hello,.intro__tagline{font-size:1.4rem}}.intro__hello .emoji,.intro__tagline .emoji{width:40px;height:40px}@media screen and (max-width:1024px){.intro__hello .emoji,.intro__tagline .emoji{width:35px;height:35px}}@media screen and (max-width:768px){.intro__hello .emoji,.intro__tagline .emoji{width:30px;height:30px}}@media screen and (max-width:360px){.intro__hello .emoji,.intro__tagline .emoji{width:25px;height:25px}}.intro__hello{font-weight:300}.intro__hello .wave-hand{background-image:url(../img/emojis/wave.png);margin-left:10px;cursor:pointer}.intro__hello .wave-hand.animated{-webkit-animation-duration:1s;animation-duration:1s;-webkit-animation-fill-mode:both;animation-fill-mode:both}.intro__hello .wave-hand.wave{-webkit-animation-name:wave;animation-name:wave}@-webkit-keyframes wave{from{-webkit-transform:none;transform:none}15%{-webkit-transform:translate3d(-20%,0,0) rotate3d(0,0,1,-10deg);transform:translate3d(-20%,0,0) rotate3d(0,0,1,-10deg)}30%{-webkit-transform:translate3d(10%,0,0) rotate3d(0,0,1,7deg);transform:translate3d(10%,0,0) rotate3d(0,0,1,7deg)}45%{-webkit-transform:translate3d(-15%,0,0) rotate3d(0,0,1,-10deg);transform:translate3d(-15%,0,0) rotate3d(0,0,1,-10deg)}60%{-webkit-transform:translate3d(10%,0,0) rotate3d(0,0,1,5deg);transform:translate3d(10%,0,0) rotate3d(0,0,1,5deg)}75%{-webkit-transform:translate3d(-5%,0,0) rotate3d(0,0,1,-2deg);transform:translate3d(-5%,0,0) rotate3d(0,0,1,-2deg)}to{-webkit-transform:none;transform:none}}@keyframes wave{from{-webkit-transform:none;transform:none}15%{-webkit-transform:translate3d(-20%,0,0) rotate3d(0,0,1,-10deg);transform:translate3d(-20%,0,0) rotate3d(0,0,1,-10deg)}30%{-webkit-transform:translate3d(10%,0,0) rotate3d(0,0,1,7deg);transform:translate3d(10%,0,0) rotate3d(0,0,1,7deg)}45%{-webkit-transform:translate3d(-15%,0,0) rotate3d(0,0,1,-10deg);transform:translate3d(-15%,0,0) rotate3d(0,0,1,-10deg)}60%{-webkit-transform:translate3d(10%,0,0) rotate3d(0,0,1,5deg);transform:translate3d(10%,0,0) rotate3d(0,0,1,5deg)}75%{-webkit-transform:translate3d(-5%,0,0) rotate3d(0,0,1,-2deg);transform:translate3d(-5%,0,0) rotate3d(0,0,1,-2deg)}to{-webkit-transform:none;transform:none}}.intro__tagline{font-weight:300;max-width:700px}.intro__tagline .name{font-weight:700}.intro__tagline .technologist{background-image:url(../img/emojis/technologist.png)}.intro__contact{font-size:1.25rem;font-weight:400}@media screen and (max-width:550px){.intro__contact{font-size:1rem}}.intro__contact .emoji.pointer{background-image:url(../img/emojis/pointright.png);width:30px;height:30px;margin:0 5px;vertical-align:text-bottom}@media screen and (max-width:550px){.intro__contact .emoji.pointer{width:25px;height:25px}}.intro__contact .highlight-link{-webkit-transition:all .2s ease-in-out;transition:all .2s ease-in-out;font-weight:400;text-decoration:none;display:inline-block;padding:2px 3px;text-decoration:none;-webkit-box-shadow:inset 0 -3px 0 #007bff;box-shadow:inset 0 -3px 0 #007bff}.intro__contact .highlight-link:hover{-webkit-box-shadow:inset 0 -33px 0 0 #007bff;box-shadow:inset 0 -33px 0 0 #007bff;color:#fff}.skills .skillz{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}@media screen and (max-width:630px){.skills .skillz{-ms-flex-wrap:wrap;flex-wrap:wrap}}@media screen and (max-width:630px){.skills .skillz__category{width:47%;margin-right:5px;margin-bottom:25px}}.skills .skillz__category__label{font-weight:700;color:#36363c;text-transform:uppercase}.skills .skillz__category__item{margin:3px 0;font-size:.9rem}.experience .jobs{margin-bottom:100px}.experience .job{margin-bottom:25px}.experience .job .time-place{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}@media screen and (max-width:480px){.experience .job .time-place{display:block}}.experience .job__company{font-weight:700}.experience .job__time{font-size:.9rem;font-family:Inconsolata,monospace}@media screen and (max-width:480px){.experience .job__time{font-size:.8rem}}.experience .arrow-link{font-size:1.25rem}.experience .arrow-link:after{width:20px;height:20px}.status{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;font-size:1.1rem;margin-top:70px}.status__light{width:30px;height:30px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center}.status__light__ring{position:absolute;width:25px;height:25px;-webkit-animation:pulsate 2s ease-out;animation:pulsate 2s ease-out;-webkit-animation-iteration-count:infinite;animation-iteration-count:infinite;opacity:0;border:3px solid #bae67e;border-radius:30px}@-webkit-keyframes pulsate{0%{-webkit-transform:scale(.1,.1);transform:scale(.1,.1);opacity:0}50%{opacity:1}100%{-webkit-transform:scale(1.2,1.2);transform:scale(1.2,1.2);opacity:0}}@keyframes pulsate{0%{-webkit-transform:scale(.1,.1);transform:scale(.1,.1);opacity:0}50%{opacity:1}100%{-webkit-transform:scale(1.2,1.2);transform:scale(1.2,1.2);opacity:0}}.status__light__led{position:absolute;width:13px;height:13px;background:#bae67e;border-radius:100%}.status__message{margin-left:15px}.featured-projects a:after{display:none}.featured-projects .project{display:-webkit-box;display:-ms-flexbox;display:flex;margin-bottom:100px;margin-left:-5%;width:125%}@media screen and (max-width:1280px){.featured-projects .project{width:115%}}@media screen and (max-width:1024px){.featured-projects .project{width:105%}}@media screen and (max-width:768px){.featured-projects .project{width:100%;display:block;margin-bottom:70px}}.featured-projects .project.screentime{margin-bottom:70px}.featured-projects .project:last-of-type{margin-bottom:0}.featured-projects .project__pic{max-width:700px;overflow:visible;margin:0}.featured-projects .project__pic a{display:block}.featured-projects .project__pic.phones a{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between}.featured-projects .project__pic.phones .phone{margin:0 -7%}.featured-projects .project__pic.phones .phone:first-of-type{margin-left:-5%}.featured-projects .project__pic img{width:100%;max-width:100%;vertical-align:bottom}.featured-projects .project__caption{width:125px;-ms-flex-negative:0;flex-shrink:0;margin-left:30px}@media screen and (max-width:768px){.featured-projects .project__caption{width:100%;margin-top:25px;margin-left:0}}.featured-projects .project__name{margin-bottom:10px}.featured-projects .project__name a{font-weight:700}.featured-projects .project p{font-size:.85rem;line-height:1.3}.other-projects .project{max-width:600px;margin-bottom:50px}.other-projects .project__name{margin-bottom:10px}.other-projects .project p{font-size:.9rem;margin-bottom:20px}.other-projects .project__used__item{display:inline-block;margin:3px 3px 3px 0;font-family:Inconsolata,monospace;font-size:.75rem;font-weight:700;padding:2px 7px;border-radius:3px;color:#007bff;border:1px solid #007bff;background:0 0}.other-projects .project__used__item:first-of-type{margin-left:0}.footer{padding:50px 80px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:justify;-ms-flex-pack:justify;justify-content:space-between;-webkit-box-align:center;-ms-flex-align:center;align-items:center}@media screen and (max-width:1024px){.footer{padding:50px}}@media screen and (max-width:630px){.footer{display:block}}@media screen and (max-width:480px){.footer{padding:50px 30px}}.footer__copyright{font-weight:700;width:200px}@media screen and (max-width:630px){.footer__copyright{width:auto;text-align:center;margin-bottom:25px}}@media screen and (max-width:630px){.footer__copyright .bottom,.footer__copyright .top{display:inline-block}}@media screen and (max-width:480px){.footer__copyright .bottom,.footer__copyright .top{display:block}}.footer__copyright .emoji{width:20px;height:20px;margin:0 3px;vertical-align:text-bottom}@media screen and (max-width:630px){.footer__links{display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}}.footer__links a{position:relative;display:inline-block;color:#007bff!important;text-transform:uppercase;font-weight:700;margin:0 15px;outline:0}@media screen and (max-width:1024px){.footer__links a{margin:0 10px}}.footer__links a:after{position:absolute;top:100%;left:0;width:100%;height:1px;background:#007bff;content:'';opacity:0;-webkit-transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,transform .3s;transition:height .3s,opacity .3s,transform .3s,-webkit-transform .3s;-webkit-transform:translateY(-5px);transform:translateY(-5px)}@media screen and (max-width:850px){.footer__links a:after{display:none}}.footer__links a:focus:after,.footer__links a:hover:after{height:2px;border-radius:3px;opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}.footer__links a .text{font-size:.9rem;display:inline;letter-spacing:1px}@media screen and (max-width:850px){.footer__links a .text{display:none}}.footer__links img{display:none;width:22px}@media screen and (max-width:850px){.footer__links img{display:inline-block}}.not-found{width:100%;height:100vh!important;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;text-align:center;padding:0 20px}.not-found .name{position:absolute;top:25px;left:30px;font-weight:700;color:#007bff;font-size:1.5rem}@media screen and (max-width:480px){.not-found .name{top:20px;left:25px;font-size:1.25rem}}.not-found h1{font-size:4rem;margin:10px 0}.not-found h2{font-size:1.5rem}@media screen and (max-width:480px){.not-found h2{font-size:1.25rem}}@media screen and (max-width:360px){.not-found h2{font-size:1.1rem}}.not-found a{font-weight:700;color:#007bff!important;position:relative;display:inline-block}.not-found a:after{position:absolute;top:100%;left:0;width:100%;height:3px;background:#007bff;content:'';opacity:0;-webkit-transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,-webkit-transform .3s;transition:height .3s,opacity .3s,transform .3s;transition:height .3s,opacity .3s,transform .3s,-webkit-transform .3s;-webkit-transform:translateY(-10px);transform:translateY(-10px)}.not-found a:focus:after,.not-found a:hover:after{height:3px;opacity:1;-webkit-transform:translateY(-5px);transform:translateY(-5px)}
+
+/* - - - - - - - - - - - - - - - - - - - - Intro section - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* Temporary placeholder style for empty sections */
+.placeholder {
+  opacity: 0.6;
+  font-style: italic;
+  border: 1px dashed currentColor;
+  padding: 12px 14px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+/* Make Intro resume link match Experience size */
+.intro .arrow-link{font-size:1.25rem}
+.intro .arrow-link:after{width:20px;height:20px}
+
+/* === Intro: equal gaps between the 3 blocks, tight spacing inside CTA === */
+
+/* Center the 3 blocks in the viewport and control the between-gaps explicitly */
+.intro {
+    justify-content: center;   /* keep content centered vertically in 100vh */
+    gap: 80px;                 /* <- this is the space between Hello ↔ Tagline ↔ CTA */
+  }
+  
+  /* Remove default margins so 'gap' is the only spacing between the 3 blocks */
+  .intro h1,
+  .intro h2,
+  .intro h3 {
+    margin: 0;
+  }
+  
+  /* Inside the CTA block: make the two lines sit very close (like pressing Enter) */
+  .intro__cta .arrow-link {
+    display: inline-block;
+    margin: 0 0 4px;           /* tiny gap above "Let's connect" */
+  }
+  .intro__cta .intro__contact {
+    margin: 0;                 /* kill the default <h3> margin */
+  }
+
+  /* === Intro: two-column layout with circular headshot === */
+
+/* Tweakable variables */
+.intro {
+  --intro-gap: 32px;           /* space between text block and photo (adjust this) */
+  --intro-block-gap: 88px;     /* vertical spacing inside the text block (Hello ↔ Tagline ↔ CTA) */
+  --intro-photo-size: clamp(180px, 30vw, 360px);  /* photo size scales; right edge stays fixed */
+}
+
+/* Inner row: two columns */
+.intro .intro__row {
+  display: grid;
+  grid-template-columns: minmax(0, 700px) auto;  /* left column maxes at 700px (your current width) */
+  align-items: center;
+  column-gap: var(--intro-gap);
+}
+
+/* Keep your left text block exactly sized, with clean internal spacing */
+.intro .intro__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--intro-block-gap);
+}
+
+/* Remove default heading margins so gap controls spacing precisely */
+.intro h1, .intro h2, .intro h3 { margin: 0; }
+
+/* Right photo: circle, right edge anchored */
+.intro .intro__media {
+  justify-self: end; /* anchors the photo's right edge; gap grows/shrinks on the left side of the photo */
+}
+
+.intro .intro__photo {
+  width: var(--intro-photo-size);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Keep your previous intro link size matching Experience */
+.intro .arrow-link { font-size: 1.25rem; }
+.intro .arrow-link:after { width: 20px; height: 20px; }
+
+/* Tighten the two lines inside CTA (resume above, connect below) */
+.intro__cta .arrow-link { display: inline-block; margin: 0 0 4px; }
+.intro__cta .intro__contact { margin: 0; }
+
+/* Responsive: stack image on top, with the same gap as Hello ↔ Tagline */
+/* Force the headshot above the text on mobile */
+@media screen and (max-width: 768px) {
+  .intro .intro__row {
+    display: grid;             /* ensure it's still a grid */
+    grid-template-columns: 1fr;/* stack into a single column */
+  }
+
+  .intro .intro__media {
+    order: -1;                 /* move image above */
+    justify-self: center;      /* center the circle image */
+    margin-bottom: 24px;       /* gap between image and "Hello" block */
+  }
+
+  .intro .intro__text {
+    gap: 32px; /* or 24px for tighter spacing */
+  }
+}
+
+/* 1) Make the whole intro section fill the viewport and let inner grid fill it */
+.intro {
+  min-height: 100svh; /* mobile-safe viewport height */
+}
+
+/* Ensure the inner layout stretches full height */
+.intro .intro__row {
+  height: 100%;
+}
+
+/* 2) DESKTOP (default): equal vertical spacing inside the LEFT text column */
+.intro .intro__text {
+  height: 100%;                 /* stretch to intro height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;/* equal space above/between/below: Hello, Tagline, CTA group */
+}
+
+/* Remove default heading margins so spacing is controlled only by space-evenly */
+.intro h1, .intro h2, .intro h3 {
+  margin: 0;
+}
+
+/* 3) MOBILE: stack headshot + the three text items, all spaced evenly edge-to-edge */
+@media screen and (max-width: 768px) {
+  /* Stack the whole intro column and distribute items (image, h1, h2, cta) evenly */
+  .intro .intro__row {
+    display: flex;                  /* override your grid on mobile */
+    flex-direction: column;
+    justify-content: space-evenly;  /* equal space top/between/bottom for ALL items */
+    height: 100%;
+  }
+
+  /* Make the text wrapper “transparent” so its CHILDREN join the same flex stack */
+  .intro .intro__text {
+    display: contents;              /* h1, h2, .intro__cta become siblings with the headshot */
+    height: auto;                   /* no fixed height here */
+  }
+
+  /* Headshot first, centered */
+  .intro .intro__media {
+    order: -1;
+    align-self: center;
+    margin: 0;                      /* let space-evenly handle spacing */
+  }
+}
+
+/* === Mobile portrait: evenly spaced stack with left-aligned text === */
+@media screen and (max-width: 768px) {
+
+  /* Make the whole intro fill the viewport height */
+  .intro {
+    min-height: 100svh;           /* more reliable on mobile than 100vh */
+    padding-top: 48px;            /* your top/bottom gutters — tweak if you like */
+    padding-bottom: 48px;
+  }
+
+  /* Stack: headshot, Hello, Tagline, CTA — spaced evenly including top/bottom */
+  .intro .intro__row {
+    display: grid;
+    grid-template-columns: 1fr;              /* single column */
+    grid-template-rows: repeat(4, max-content);
+    align-content: space-evenly;             /* <-- equal space above/between/below */
+    justify-items: start;                    /* keep items left-aligned */
+    row-gap: 0;                              /* gaps are handled by space-evenly */
+  }
+
+  /* Ensure order: headshot first, then the text block pieces */
+  .intro .intro__media {
+    order: -1;                 /* image goes above */
+    justify-self: center;      /* image centered horizontally */
+    margin: 0;                 /* no extra margins that would break even spacing */
+  }
+
+  /* Inside the text block, remove margins so spacing is controlled by the grid */
+  .intro .intro__text {
+    display: contents;         /* flatten children so rows are: h1, h2, CTA */
+  }
+
+  .intro h1,
+  .intro h2,
+  .intro .intro__cta {
+    margin: 0;                 /* kill default margins */
+    text-align: left;          /* prevent unexpected centering */
+    width: 100%;
+  }
+
+  /* Keep CTA tight internally (resume line above, connect line below) */
+  .intro__cta .arrow-link { display: inline-block; margin: 0 0 4px; }
+  .intro__cta .intro__contact { margin: 0; }
+}
+
+.intro {
+  --intro-photo-size: clamp(240px, 25vw, 400px);
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Sections after intro - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* Project images */
+.other-projects .project__image {
+  margin-bottom: 18px;         /* space between image and title */
+}
+
+.other-projects .project__image img {
+  display: block;
+  max-width: 100%;             /* never exceed the container width */
+  width: 520px;                /* default size on desktop */
+  height: auto;
+  border-radius: 32px;         /* optional: rounded corners */
+}
+
+/* Responsive: make image shrink to fit mobile width */
+@media screen and (max-width: 768px) {
+  .other-projects .project__image img {
+    width: 100%;               /* expands to edge of right margin */
+    max-width: 100%;           /* respect container padding */
+  }
+}
+
+/* === Certifications & Professional Certificates featured layout
+      caption fixed, image fills the middle === */
+
+.certifications.featured-projects .project,
+.professional-certificates.featured-projects .project {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin-left: 0;        /* cancel theme's bleed by default (see bleed section below) */
+}
+
+/* Middle column (image) = fills all space between left title and right caption */
+.certifications.featured-projects .project__pic,
+.professional-certificates.featured-projects .project__pic {
+  flex: 1 1 auto;        /* take remaining space */
+  max-width: none;       /* remove theme cap */
+  min-width: 0;          /* allow flex shrink when needed */
+  margin: 0;             /* keep tight to columns */
+}
+
+.certifications.featured-projects .project__pic img,
+.professional-certificates.featured-projects .project__pic img {
+  display: block;
+  width: 100%;           /* upscale to fill column (even if low-res) */
+  height: auto;          /* no cropping; preserve aspect ratio */
+  border-radius: 32px;   /* match projects rounding */
+}
+
+/* Right column (caption) = fixed width so its right edge stays on page gutter */
+.certifications.featured-projects .project__caption,
+.professional-certificates.featured-projects .project__caption {
+  flex: 0 0 125px;       /* EXACTLY like the original theme */
+  width: 125px;          /* explicit for safety */
+  max-width: 125px;
+  margin-left: 30px;     /* gap between image and caption */
+  /* let text wrap naturally; DON'T clip */
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+.certifications.featured-projects .project__name,
+.professional-certificates.featured-projects .project__name {
+  display: block;
+}
+
+/* Make the title + arrow wrap instead of overflowing */
+.certifications.featured-projects .project__name .arrow-link,
+.professional-certificates.featured-projects .project__name .arrow-link {
+  display: inline;               /* keep arrow inline with text */
+  white-space: normal;           /* allow wrapping */
+  overflow-wrap: anywhere;       /* break long words if needed */
+  word-break: break-word;        /* safety for very long tokens */
+  line-height: 1.3;
+}
+
+/* Show the same arrow as "Other Projects" inside Certifications/Prof Certs */
+.certifications.featured-projects .project__name .arrow-link:after,
+.professional-certificates.featured-projects .project__name .arrow-link:after {
+  display: inline-block !important; /* override the theme's featured-projects rule */
+}
+
+/* Optional: keep the original wider image bleed OFF for this section
+   (width reset to 100%) */
+.certifications.featured-projects .project.screentime,
+.certifications.featured-projects .project,
+.professional-certificates.featured-projects .project {
+  width: 100%;
+}
+
+/* Mobile: stack like the theme */
+@media (max-width: 768px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project {
+    display: block;
+  }
+  .certifications.featured-projects .project__caption,
+  .professional-certificates.featured-projects .project__caption {
+    width: auto;
+    max-width: none;
+    margin-left: 0;
+    margin-top: 25px;
+  }
+}
+
+/* === RESTORE DEVELOPER GUTTERS & BLEED === */
+
+/* Sections: developer defaults (already declared earlier) — force them back if overridden */
+.section {
+  padding: 100px 170px !important;
+}
+@media screen and (max-width: 1280px) {
+  .section { padding: 100px !important; }
+}
+@media screen and (max-width: 1024px) {
+  .section { padding: 50px !important; }
+}
+@media screen and (max-width: 480px) {
+  .section { padding: 50px 35px !important; }
+}
+
+/* Footer: developer defaults */
+.footer {
+  padding: 50px 80px !important;
+}
+@media screen and (max-width: 1024px) {
+  .footer { padding: 50px !important; }
+}
+@media screen and (max-width: 480px) {
+  .footer { padding: 50px 30px !important; }
+}
+
+/* Featured Projects: restore developer's wider "bleed" */
+.featured-projects .project {
+  margin-left: -5% !important;
+  width: 125% !important;
+}
+@media screen and (max-width: 1280px) {
+  .featured-projects .project { width: 115% !important; }
+}
+@media screen and (max-width: 1024px) {
+  .featured-projects .project { width: 105% !important; }
+}
+@media screen and (max-width: 768px) {
+  .featured-projects .project {
+    width: 100% !important;
+    margin-left: 0 !important;
+    display: block; /* same as developer */
+  }
+}
+
+/* Make Certifications & Professional Certificates match Featured Projects layout exactly (same bleed) */
+.certifications.featured-projects .project,
+.professional-certificates.featured-projects .project {
+  margin-left: -5% !important;
+  width: 125% !important;
+}
+@media screen and (max-width: 1280px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project { width: 115% !important; }
+}
+@media screen and (max-width: 1024px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project { width: 105% !important; }
+}
+@media screen and (max-width: 768px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project {
+    width: 100% !important;
+    margin-left: 0 !important;
+    display: block; /* stack like the theme */
+  }
+}
+
+/* Other Projects: keep the developer's non-bleeding layout */
+.other-projects .project {
+  width: 100% !important;
+  margin-left: 0 !important;
+}
+
+.project-detail .project__pic img { border-radius: 32px; }
+
+/* === Skills: equal column widths + equal gaps === */
+.skills .skillz {
+  display: grid;                          /* replace flex */
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 4 equal columns */
+  gap: 32px;                               /* uniform space between columns & rows */
+  align-items: start;
+}
+
+/* kill old flex-era widths/margins on categories */
+.skills .skillz__category {
+  width: auto !important;
+  margin: 0;                               /* spacing now handled by grid gap */
+}
+
+/* Responsive steps (tweak if you like) */
+@media (max-width: 1024px) {
+  .skills .skillz { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 768px) {
+  .skills .skillz { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .skills .skillz { grid-template-columns: 1fr; }
+}
+
+/* Awards: image above text, left-aligned with the text container */
+.awards .award {
+  margin-bottom: 40px;            /* space between awards */
+}
+
+.awards .award__image {
+  /* make the wrapper follow the text container’s left edge */
+  width: 100%;
+  text-align: left;               /* kill any inherited centering */
+  margin: 0;                      /* no side margins */
+  padding: 0;                     /* no side padding */
+  margin-bottom: 16px;            /* space between image and text */
+}
+
+.awards .award__image img {
+  display: block;
+  width: 100%;                    /* responsive width of wrapper */
+  max-width: 520px;               /* same cap as project thumbnails */
+  height: auto;
+  border-radius: 32px;            /* same 32px rounding */
+  margin: 0;                      /* ensure no auto-centering */
+}
+
+/* Projects: let titles wrap to match the description width */
+.other-projects .project__name { 
+  max-width: 100%;
+}
+
+.other-projects .project__name .arrow-link {
+  display: inline;           /* keep arrow inline with text */
+  white-space: normal;       /* allow line wrapping */
+  overflow-wrap: anywhere;   /* break very long words/URLs if needed */
+  word-break: break-word;    /* extra safety */
+  line-height: 1.3;
+}
+
+/* Leadership: 2-column layout (details + time), stacked position/description */
+.leadership .time-place {
+  display: grid;
+  grid-template-columns: 1fr auto;  /* details take space, time fixed */
+  column-gap: 30px;
+  align-items: start;
+}
+
+.leadership .job__company {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.leadership .job__desc {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.leadership .job__time {
+  font-size: 0.9rem;
+  font-family: Inconsolata, monospace;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 768px) {
+  .leadership .time-place {
+    grid-template-columns: 1fr;
+  }
+  .leadership .job__time {
+    text-align: left;
+    margin-top: 8px;
+  }
+}
+
+/* Leadership/Experience job rows */
+.experience .job .time-place {
+  display: flex;
+  justify-content: space-between;
+  gap: 70px; /* adjust this value until spacing looks equal */
+}
+
+/* Leadership: scale down arrow-link to match description text */
+.leadership .job__links .arrow-link {
+  font-size: 1rem;        /* same as description */
+  line-height: 1.5;       /* keep vertical rhythm */
+  font-weight: 400;       /* normal weight like description */
+}
+
+.leadership .job__links .arrow-link:after {
+  width: 12px;            /* smaller arrow */
+  height: 12px;           /* keep proportions */
+  margin-left: 8px;       /* tighter gap between text and arrow */
+  bottom: 1px;            /* align baseline with text */
+}
+
+/* Leadership: links stacked tightly like text lines */
+.leadership .job__links {
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;        /* spacing above the FIRST link only */
+}
+
+.leadership .job__links p {
+  margin: 0;              /* kill default paragraph spacing */
+}
+
+.leadership .job__links .arrow-link {
+  font-size: 1rem;        /* match description size */
+  line-height: 1.4;       /* normal text rhythm */
+  font-weight: 400;
+  margin: 0;              /* no extra gap between links */
+}
+
+.leadership .job__links .arrow-link:after {
+  width: 12px;            /* smaller arrow */
+  height: 12px;
+  margin-left: 8px;
+  bottom: 1px;
+}
+
+/* Leadership entries */
+.leadership .job {
+  margin-bottom: 0px; /* space between different leadership entries */
+}
+
+/* Inside a single entry, keep position + description + links close */
+.leadership .job__company,
+.leadership .job__position,
+.leadership .job__links {
+  margin-bottom: 0px;   /* minimal spacing, like single line height */
+}
+
+
+
+/* Leadership: keep Position (left) + Time (right) on the SAME row on small screens */
+@media (max-width: 780px) {
+  /* make the row flex again (theme sets it to block on mobile) */
+  .leadership.experience .job .time-place {
+    display: flex !important;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;             /* small breathing room */
+  }
+
+  /* let the position grow and wrap; prevent it from pushing the date down */
+  .leadership.experience .job__company {
+    flex: 1 1 auto;
+    min-width: 0;          /* allow wrapping instead of forcing the date to a new line */
+  }
+
+  /* keep the date on the right, one line */
+  .leadership.experience .job__time {
+    flex: 0 0 auto;
+    white-space: nowrap;   /* stops the date from wrapping and dropping to next line */
+    text-align: right;
+  }
+
+  /* description sits below the row normally */
+  .leadership.experience .job__position {
+    width: 100%;
+    margin-top: 6px;       /* tiny gap under the position/date row (adjust to taste) */
+  }
+}
+
+/* Leadership (mobile): remove vertical gap between row (Position+Time) and Description */
+@media (max-width: 780px) {
+  .leadership.experience .job .time-place {
+    margin-bottom: 0;          /* no gap under the row */
+  }
+  .leadership.experience .job__company,
+  .leadership.experience .job__time {
+    margin: 0;                  /* ensure no margins here either */
+  }
+  .leadership.experience .job__position {
+    margin-top: 0 !important;   /* override the 6px you set earlier */
+  }
+  .leadership.experience .job__position p {
+    margin: 0;                  /* kill default p margins */
+    line-height: 1.35;          /* tidy single-line-ish spacing; tweak 1.2–1.4 to taste */
+  }
+}
+
+/* Leadership (mobile & desktop): tighten spacing under Position+Time row */
+.leadership.experience .job__position p {
+  margin-top: 0 !important;     /* no gap above description */
+  margin-bottom: 0 !important;  /* no gap below description */
+  line-height: 1.35;            /* keep readable line spacing */
+}
+
+/* Optional: if you want just a *tiny* breathing room (like half a line), use margin-top: 2px instead */
+
+/* Leadership entries: restore spacing between entries */
+.leadership .job {
+  margin-bottom: 50px;   /* same as developer’s Experience section */
+}
+
+/* Keep Position + Time row tight with Description */
+.leadership .job__position p {
+  margin-top: 0 !important;     /* no extra gap above */
+  margin-bottom: 0 !important;  /* no extra gap below */
+  line-height: 1.35;            /* readable spacing */
+}
+
+/* Add space between description and links */
+.leadership .job__links {
+  margin-top: 24px;   /* roughly like one <br>, adjust to 10–14px if needed */
+}
+
+/* Restore bullets only for Internship descriptions */
+.internship .job__position ul {
+  list-style: disc;       /* show bullets */
+  margin-left: 20px;      /* indent bullets a bit */
+  padding-left: 10px;
+}
+
+.internship .job__position li {
+  margin-bottom: 6px;     /* spacing between bullet points */
+}
+
+.professional-certificates.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+.certifications.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+.other-projects .project__name-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: inline;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.professional-certificates .project__name-text,
+.certifications .project__name-text {
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: inline;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+.leadership .job__position p {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0 0 20px 0;
+}
+
+.leadership .job__position .arrow-link {
+  font-size: 0.9rem;
+  font-weight: 700; /* bold, like other sections */
+  line-height: 1.35;
+  margin: 0;
+}
+
+.leadership .job__position .arrow-link:after {
+  width: 13px;
+  height: 13px;
+  margin-left: 8px;
+  bottom: 1px;
+}
+
+.arrow-link:after {
+  margin-left: 10px; /* consistent gap for all sections */
+}
+
+/* Education section: match description and arrow-link styles to Leadership */
+.education .job__description,
+.education .job__description p {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0 0 20px 0;
+}
+
+.education .job__description .arrow-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.education .job__description .arrow-link:after {
+  width: 13px;
+  height: 13px;
+  margin-left: 10px;
+  bottom: 1px;
+}
+
+/* Awards section: match description and arrow-link styles to Leadership */
+.awards .job p,
+.awards .job__description,
+.awards .job__description p {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0 0 20px 0;
+}
+
+.awards .job .arrow-link,
+.awards .job__description .arrow-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.awards .job .arrow-link:after,
+.awards .job__description .arrow-link:after {
+  width: 13px;
+  height: 13px;
+  margin-left: 10px;
+  bottom: 1px;
+}
+
+.education .job__description .edu-break {
+  display: block;
+  height: 0;
+  margin-top: 0px; /* Adjust as needed */
+}
+
+/* Internship section: match description and arrow-link styles to other sections */
+.internship .job__position,
+.internship .job__position p,
+.internship .job__position ul {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0 0 20px 0;
+}
+
+.internship .job__position .arrow-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.internship .job__position .arrow-link:after {
+  width: 13px;
+  height: 13px;
+  margin-left: 10px;
+  bottom: 1px;
+}
+
+/* Profile section: match description and arrow-link styles to other sections */
+.profile .section__content p {
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0 0 20px 0;
+}
+
+.profile .section__content .arrow-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.profile .section__content .arrow-link:after {
+  width: 13px;
+  height: 13px;
+  margin-left: 10px;
+  bottom: 1px;
+}
+
+
+
+/* === Global description typography ===
+   Change these vars to update ALL sections at once */
+:root{
+  --desc-size: 0.95rem;
+  --desc-line: 1.45;
+  --desc-weight: 300;
+  --desc-margin-bottom: 20px;
+
+  /* Arrow link sizing that scales with text */
+  --arrow-size: 0.9em;
+  --arrow-gap: 0.6em;
+  --arrow-baseline: 0.1em;
+}
+
+/* Apply to all section descriptions (p or wrappers that contain lists/HTML) */
+.other-projects .project p,
+.certifications.featured-projects .project__caption p,
+.professional-certificates.featured-projects .project__caption p,
+.conferences .project p,
+.publications .project p,
+.leadership .job__position p,
+.awards .job p,
+.education .job__description,
+.education .job__description p,
+.internship .job__position,
+.internship .job__position p,
+.profile .section__content p {
+  font-size: var(--desc-size);
+  line-height: var(--desc-line);
+  font-weight: var(--desc-weight);
+  margin: 0 0 var(--desc-margin-bottom) 0;
+}
+
+/* Lists inside any description use the same typography */
+.other-projects .project ul,
+.certifications.featured-projects .project__caption ul,
+.professional-certificates.featured-projects .project__caption ul,
+.conferences .project ul,
+.publications .project ul,
+.leadership .job__position ul,
+.awards .job ul,
+.education .job__description ul,
+.internship .job__position ul,
+.profile .section__content ul {
+  font: inherit;
+  line-height: inherit;
+  margin: 0 0 var(--desc-margin-bottom) 20px;
+  padding-left: 10px;
+  list-style: disc;
+}
+.other-projects .project li,
+.certifications.featured-projects .project__caption li,
+.professional-certificates.featured-projects .project__caption li,
+.conferences .project li,
+.publications .project li,
+.leadership .job__position li,
+.awards .job li,
+.education .job__description li,
+.internship .job__position li,
+.profile .section__content li {
+  margin-bottom: 6px;
+}
+
+/* Make arrow links feel like part of the description (size inherits) */
+.section .arrow-link {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 700; /* bold only */
+}
+.arrow-link:after {
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  margin-left: var(--arrow-gap);
+  bottom: var(--arrow-baseline);
+}
+
+/* Keep arrows visible in featured captions (theme hides a:after there) */
+.certifications.featured-projects .project__caption .arrow-link:after,
+.professional-certificates.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+
+
+/* Ensure arrow links render consistently everywhere (and scale with text) */
+.section .arrow-link {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: 700;
+}
+.section .arrow-link:after {
+  content: '';
+  position: relative;
+  bottom: var(--arrow-baseline, 2px);
+  margin-left: var(--arrow-gap, 10px);
+  width: var(--arrow-size, 15px);
+  height: var(--arrow-size, 15px);
+  display: inline-block;
+  vertical-align: middle;
+  background: url(../img/arrow.png) no-repeat center;
+  background-size: 100%;
+  transition: transform .2s ease-in-out;
+}
+.section .arrow-link:hover:after { transform: translateX(7px); }
+
+/* Re-enable arrows inside featured captions (theme hides :after globally there) */
+.certifications.featured-projects .project__caption .arrow-link:after,
+.professional-certificates.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+/* Subpage essentials */
+.project-detail { display: block; }
+.project-hero { position: relative; z-index: 0; }
+
+
+
+.project-detail .arrow-link--back:after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Keep only the left arrow before "Back" */
+.arrow-link--back {
+  display: inline-block;
+  white-space: nowrap;
+}
+.arrow-link--back:before {
+  content: '';
+  position: relative;
+  bottom: 2px;
+  margin-right: 15px;
+  width: var(--arrow-size, 15px);
+  height: var(--arrow-size, 15px);
+  display: inline-block;
+  vertical-align: middle;
+  background: url(../img/arrow.png) no-repeat center;
+  background-size: 100%;
+  transform: scaleX(-1);
+  transition: transform .2s ease-in-out;
+}
+.arrow-link--back:hover:before {
+  transform: scaleX(-1) translateX(7px);
+}
+
+
+
+/* Site background colors (light/dark) */
+html, body {
+  background-color: #F6F5F7 !important; /* light */
+}
+
+html.night, body.night {
+  background-color: #222325 !important; /* dark */
+}
+
+
+
+/* === SF Pro Text (Regular, Italic, Bold) === */
+@font-face {
+  font-family: "SF Pro Text";
+  src: url("../fonts/sf-pro/SF-Pro-Text-Regular.otf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Pro Text";
+  src: url("../fonts/sf-pro/SF-Pro-Text-RegularItalic.otf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Pro Text";
+  src: url("../fonts/sf-pro/SF-Pro-Text-Bold.otf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Make SF Pro Text the site-wide default */
+html, body {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* === New York (serif) — core weights/styles === */
+/* Pick the optical size you want (Small/Medium/Large/ExtraLarge). 
+   Small works well for normal UI sizes; Large for big headings. */
+
+/* Regular (400) */
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkSmall-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* Italic (400 italic) */
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkSmall-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+/* Bold (700) */
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkSmall-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+/* Bold Italic (700 italic) */
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkSmall-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Optional: Semibold (600) for big titles (uses Large optical size) */
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkLarge-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "New York";
+  src: url("../fonts/new-york/NewYorkLarge-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Use New York for section titles (light + dark) */
+html:not(.night) {
+  --section-title-family: "New York", Georgia, "Times New Roman", serif;
+}
+html.night {
+  --section-title-family: "New York", Georgia, "Times New Roman", serif;
+}
+
+/* Use New York for project titles and subpage titles */
+html:not(.night) .other-projects .project__name-text,
+html.night        .other-projects .project__name-text {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+}
+
+/* Subpage big title */
+.project-detail__title {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+}
+
+/* Utility (use on any element if needed) */
+.ny { font-family: "New York", Georgia, "Times New Roman", serif !important; }
+
+/* SF Mono font faces */
+@font-face {
+  font-family: "SF Mono";
+  src: url("../fonts/sf-mono/SF-Mono-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Mono";
+  src: url("../fonts/sf-mono/SF-Mono-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Mono";
+  src: url("../fonts/sf-mono/SF-Mono-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Mono";
+  src: url("../fonts/sf-mono/SF-Mono-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+
+/* Global typography spacing: keep letters natural (no compressed/divergent spacing) */
+html, body,
+.section, .project-detail, .intro, .footer,
+.experience, .skills, .other-projects, .featured-projects,
+.publications, .conferences, .leadership, .education,
+.awards, .profile, .internship {
+  letter-spacing: normal;     /* auto tracking */
+  word-spacing: normal;       /* natural word gaps */
+  font-kerning: normal;       /* enable kerning pairs */
+  font-variant-ligatures: normal;
+  text-rendering: optimizeLegibility;
+  font-stretch: 100%;         /* avoid condensed/expanded */
+}
+
+/* Ensure links inside descriptions inherit the natural spacing */
+.section .arrow-link { letter-spacing: inherit; word-spacing: inherit; }
+
+
+
+/* Keep the first line on one line and let the block size to its content */
+.footer__copyright {
+  width: auto !important;
+  flex: 0 0 auto;         /* don’t shrink */
+}
+.footer__copyright .top {
+  white-space: nowrap;    /* “Copyright 2025 John Ivan.” stays on one line */
+}
+
+
+
+/* Match date typography to description in Education, Leadership, Awards */
+.education.experience .job__time,
+.leadership.experience .job__time,
+.awards.experience .job__time {
+  font-size: var(--desc-size);
+  line-height: var(--desc-line);
+  font-weight: var(--desc-weight);
+  font-family: inherit;    /* remove monospace */
+  font-style: inherit;
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  color: inherit;
+}
+
+
+
+/* Global image corner radius */
+:root{
+  --img-radius: 36px;          /* desktop/tablet */
+  --img-radius-mobile: 20px;   /* small phones */
+  --hero-radius: 0px;          /* full-bleed hero; keep 0 unless you want rounded */
+}
+
+/* Section thumbnails and images */
+.other-projects .project__image img,
+.certifications.featured-projects .project__pic img,
+.professional-certificates.featured-projects .project__pic img,
+.conferences .project__image img,
+.publications .project__image img,
+.awards .award__image img,
+.project-detail .project__pic img,   /* subpage cover inside content column */
+.project-detail__body img {          /* markdown/body images on subpages */
+  border-radius: var(--img-radius) !important;
+}
+
+/* Optional: smaller radius on tiny screens */
+@media (max-width: 480px) {
+  .other-projects .project__image img,
+  .certifications.featured-projects .project__pic img,
+  .professional-certificates.featured-projects .project__pic img,
+  .conferences .project__image img,
+  .publications .project__image img,
+  .awards .award__image img,
+  .project-detail .project__pic img,
+  .project-detail__body img {
+    border-radius: var(--img-radius-mobile) !important;
+  }
+}
+
+/* Subpage hero (full-bleed) */
+.project-hero {
+  border-radius: var(--hero-radius) !important;
+  overflow: hidden; /* keep corners clean if you add rounding */
+}
+
+
+
+/* Use SF Pro for the project "used/thing" chips */
+.other-projects .project__used__item {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+  letter-spacing: normal;
+  word-spacing: normal;
+  font-kerning: normal;
+}
+
+
+
+.project-detail__tags .tag {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+
+
+/* --- Section titles: right-align on landscape, left-align on mobile --- */
+/* Tunable “column width” for titles and the gap to content */
+:root {
+  --section-title-col: clamp(200px, 18vw, 320px); /* title column width (right-aligned) */
+  --section-gap: clamp(24px, 4vw, 70px);          /* space between title and content */
+}
+
+/* Landscape/desktop: right-aligned, fixed column, wraps without overlapping */
+.section__title {
+  text-align: right !important;
+  width: var(--section-title-col) !important;
+  flex: 0 0 var(--section-title-col) !important;  /* fixes the column width */
+  margin-right: var(--section-gap) !important;    /* consistent distance to content */
+  overflow-wrap: anywhere;                         /* wrap long words */
+  word-break: break-word;                          /* extra safety */
+  hyphens: auto;                                   /* nicer breaks if available */
+}
+
+/* Mobile/portrait: left-aligned, no fixed column, content stacks below */
+@media (max-width: 768px) {
+  .section__title {
+    text-align: left !important;
+    width: auto !important;
+    flex: 0 1 auto !important;
+    margin-right: 0 !important;
+  }
+}
+
+/* Skills: keep category headers in normal case */
+.skills .skillz__category__label {
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+/* Consistent gap between image and caption (tweak once) */
+:root { --pcap-gap: 30px; }
+
+/* Image column: size to its intrinsic width or image_max (no flex-grow) */
+.certifications.featured-projects .project__pic,
+.professional-certificates.featured-projects .project__pic {
+  flex: 0 0 auto;       /* don't steal space from caption */
+  width: auto;
+  max-width: none;
+}
+
+/* Caption column: fill remaining space; right edge pinned to section gutter */
+.certifications.featured-projects .project__caption,
+.professional-certificates.featured-projects .project__caption {
+  flex: 1 1 auto;       /* expand/shrink as image changes */
+  min-width: 0;         /* allow proper wrapping instead of overflow */
+  width: auto;
+  max-width: none;
+  margin-left: var(--pcap-gap);  /* constant gap to image */
+}
+
+/* Mobile: stack as usual (no special handling needed, but keep safe) */
+@media (max-width: 768px) {
+  .certifications.featured-projects .project__pic,
+  .professional-certificates.featured-projects .project__pic {
+    width: 100%;
+  }
+  .certifications.featured-projects .project__caption,
+  .professional-certificates.featured-projects .project__caption {
+    width: auto;
+    margin-left: 0;
+  }
+}
+
+
+
+/* Responsive image wrappers: use --img-max from templates; shrink on narrow viewports */
+.other-projects .project__image,
+.conferences .project__image,
+.publications .project__image,
+.awards .award__image,
+.experience .job__image,
+.certifications.featured-projects .project__pic,
+.professional-certificates.featured-projects .project__pic,
+.project-detail .project__pic {
+  width: 100%;
+  max-width: min(100%, var(--img-max, 520px)) !important; /* cap at image_max, else default 520 */
+  flex: 0 1 var(--img-max, 520px); /* in flex layouts, base on image_max but allow shrinking */
+}
+
+/* Images always fill their wrapper proportionally */
+.other-projects .project__image img,
+.conferences .project__image img,
+.publications .project__image img,
+.awards .award__image img,
+.experience .job__image img,
+.certifications.featured-projects .project__pic img,
+.professional-certificates.featured-projects .project__pic img,
+.project-detail .project__pic img {
+  display: block;
+  width: 100% !important;
+  height: auto;
+}
+
+/* 1) Prevent images from entering the title column on featured sections */
+.certifications.featured-projects .section__content,
+.professional-certificates.featured-projects .section__content {
+  position: relative;
+  overflow: hidden; /* clip any left-bleed so it can’t overlap the title */
+}
+
+/* 2) Disable the wide left-bleed earlier to protect the title column */
+@media (max-width: 1280px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project {
+    width: 115% !important;
+  }
+}
+@media (max-width: 1180px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project {
+    margin-left: 0 !important;
+    width: 100% !important; /* no bleed when space gets tight */
+  }
+}
+
+/* 3) If the viewport can’t fit Title column + gap + min image, wrap to stacked layout */
+@media (max-width: 1100px) {
+  .section {
+    flex-wrap: wrap; /* title on line 1, content below — before true “mobile” */
+  }
+  .section .section__title {
+    width: 100% !important;
+    flex: 0 0 100% !important;
+    margin-right: 0 !important;
+    text-align: left !important; /* left-align once wrapped */
+  }
+  .section .section__content {
+    width: 100%;
+  }
+}
+
+/* 4) Keep non-hyphenated, word-boundary wrapping for section titles (safety) */
+.section__title {
+  hyphens: none !important;
+  -webkit-hyphens: none !important;
+  -ms-hyphens: none !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+
+
+
+/* 1) Do not clip the featured sections’ content */
+.certifications.featured-projects .section__content,
+.professional-certificates.featured-projects .section__content {
+  overflow: visible !important;
+}
+
+/* 2) Remove the wide bleed that pushes rows outside the content column */
+.certifications.featured-projects .project,
+.professional-certificates.featured-projects .project {
+  margin-left: 0 !important;
+  width: 100% !important;
+}
+
+/* 3) Image column: size by --img-max, but allow shrinking as viewport narrows */
+.certifications.featured-projects .project__pic,
+.professional-certificates.featured-projects .project__pic {
+  flex: 0 1 var(--img-max, 520px) !important;
+  max-width: min(100%, var(--img-max, 520px)) !important;
+}
+
+/* 4) Text (name + description): fill remaining space, never clipped */
+.certifications.featured-projects .project__caption,
+.professional-certificates.featured-projects .project__caption {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;   /* allow proper wrapping */
+  max-width: none !important;
+  margin-left: var(--pcap-gap, 30px) !important;
+  overflow: visible !important;
+}
+
+
+
+/* Featured sections: consistent image width and alignment */
+:root{
+  --feat-caption: 125px;  /* fixed caption column width (theme default) */
+  --pcap-gap: 30px;       /* gap between image and caption */
+}
+
+/* Kill bleed and lock both sections to identical row layout */
+.certifications.featured-projects .project,
+.professional-certificates.featured-projects .project {
+  display: flex !important;
+  align-items: flex-start;
+  width: 100% !important;
+  margin-left: 0 !important;
+}
+
+/* Caption: fixed width so image gets the same remaining space in both sections */
+.certifications.featured-projects .project__caption,
+.professional-certificates.featured-projects .project__caption {
+  flex: 0 0 var(--feat-caption) !important;
+  width: var(--feat-caption) !important;
+  max-width: var(--feat-caption) !important;
+  margin-left: var(--pcap-gap) !important;
+  min-width: 0;
+}
+
+/* Image wrapper: take remaining space but cap at image_max; shrink on narrow viewports */
+.certifications.featured-projects .project__pic,
+.professional-certificates.featured-projects .project__pic {
+  flex: 1 1 auto !important;
+  width: min(var(--img-max, 520px), calc(100% - var(--feat-caption) - var(--pcap-gap))) !important;
+  max-width: min(var(--img-max, 520px), calc(100% - var(--feat-caption) - var(--pcap-gap))) !important;
+}
+
+/* Images fill their wrapper */
+.certifications.featured-projects .project__pic img,
+.professional-certificates.featured-projects .project__pic img {
+  display: block;
+  width: 100% !important;
+  height: auto;
+}
+
+/* Stack on mobile (unchanged behavior) */
+@media (max-width: 768px) {
+  .certifications.featured-projects .project,
+  .professional-certificates.featured-projects .project { display: block !important; }
+  .certifications.featured-projects .project__caption,
+  .professional-certificates.featured-projects .project__caption {
+    width: auto !important; max-width: none !important; margin-left: 0 !important;
+  }
+  .certifications.featured-projects .project__pic,
+  .professional-certificates.featured-projects .project__pic {
+    width: 100% !important; max-width: min(100%, var(--img-max, 520px)) !important;
+  }
+}
+
+
+
+/* Conferences/Certs/Prof Certs — same responsive image behavior via --img-max */
+.other-projects .project__image {
+  width: 100%;
+  max-width: min(100%, var(--img-max, 520px)) !important;
+}
+.other-projects .project__image img {
+  display: block;
+  width: 100% !important;
+  height: auto;
+  border-radius: var(--img-radius, 32px);
+}
+
+
+
+/* Shared gap between “name” and description across sections */
+:root { --name-desc-gap: 10px; }
+
+/* Certifications (other-projects): name → description gap */
+.other-projects .project__name {
+  margin-bottom: var(--name-desc-gap) !important;
+}
+
+/* Awards (experience): award/date row → description gap */
+.awards .time-place {
+  margin-bottom: var(--name-desc-gap) !important;
+}
+
+
+
+/* Arrow asset swap (light/dark) */
+:root {
+  --arrow-img: url("../img/arrow/arrow-light.webp");
+}
+html.night {
+  --arrow-img: url("../img/arrow/arrow-dark.webp");
+}
+
+/* Point all arrow UI to the new assets */
+.section .arrow-link:after,
+.arrow-link--back:before {
+  background-image: var(--arrow-img) !important; /* keeps size/pos/repeat from earlier rules */
+}
+
+
+
+/* Arrow assets (light/dark) */
+:root { --arrow-img: url("../img/arrow/arrow-light.webp"); }
+html.night { --arrow-img: url("../img/arrow/arrow-dark.webp"); }
+
+/* Global sizing for arrow icons (used site‑wide) */
+:root{
+  --arrow-size: 0.9em;
+  --arrow-gap: 0.6em;
+  --arrow-baseline: 0.1em;
+}
+
+/* Show arrow after ANY .arrow-link (not just inside .section) */
+.arrow-link {
+  font-weight: 700; /* keep consistent */
+}
+.arrow-link:after {
+  content: '' !important;
+  position: relative;
+  bottom: var(--arrow-baseline);
+  margin-left: var(--arrow-gap);
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  display: inline-block;
+  vertical-align: middle;
+  background-image: var(--arrow-img) !important;   /* new assets */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  transition: transform .2s ease-in-out;
+}
+.arrow-link:hover:after { transform: translateX(7px); }
+
+/* Back link: use left arrow in front, with the same asset */
+.arrow-link--back:before {
+  content: '' !important;
+  position: relative;
+  bottom: var(--arrow-baseline);
+  margin-right: var(--arrow-gap);
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  display: inline-block;
+  vertical-align: middle;
+  background-image: var(--arrow-img) !important;   /* new assets */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  transform: scaleX(-1);
+  transition: transform .2s ease-in-out;
+}
+.arrow-link--back:hover:before { transform: scaleX(-1) translateX(7px); }
+
+/* Ensure featured captions don’t hide arrows */
+.certifications.featured-projects .project__caption .arrow-link:after,
+.professional-certificates.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+
+
+/* Set vertical gap between stacked section title and content */
+@media (max-width: 1100px) {
+  /* This targets the intermediate "tablet" size before full mobile */
+  .section .section__title {
+    margin-bottom: 36px !important; /* Add space below title when stacked */
+  }
+}
+
+/* Also ensure the mobile view has consistent spacing */
+@media (max-width: 768px) {
+  /* Full mobile view */
+  .section .section__title {
+    margin-bottom: 12px !important; /* Slightly less space on very small screens */
+  }
+}
+
+
+
+/* === Consistent section spacing === */
+:root {
+  --section-gap: 100px; /* Adjust this value to control the gap between all sections */
+}
+
+/* Reset all section padding to be consistent */
+.section {
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+/* Gap between intro and the first section */
+.intro {
+  margin-bottom: 0; /* remove any existing margin */
+  padding-bottom: var(--section-gap);
+}
+
+/* Remove doubled spacing between sections */
+.section + .section {
+  padding-top: 0; /* Remove top padding when sections are adjacent */
+}
+
+/* Last section to footer gap */
+.section:last-of-type {
+  margin-bottom: var(--section-gap); /* Space before footer */
+}
+
+/* Media queries to adjust spacing on smaller screens */
+@media screen and (max-width: 768px) {
+  :root {
+    --section-gap: 70px; /* Smaller gap on tablet */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  :root {
+    --section-gap: 50px; /* Even smaller gap on mobile */
+  }
+}
+
+/* Equal vertical spacing on mobile: top edge ↔ h1 ↔ h2 ↔ CTA ↔ bottom edge */
+@media (max-width: 768px) {
+  .intro {
+    min-height: 100svh !important;   /* reliable mobile viewport height */
+    padding-top: 0 !important;       /* remove vertical padding so edges count */
+    padding-bottom: 0 !important;
+  }
+
+  .intro .intro__row {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-evenly !important;  /* equal space above/between/below */
+    align-items: stretch !important;
+    height: 100% !important;
+    gap: 0 !important;               /* ensure gap doesn’t interfere */
+  }
+
+  /* Flatten the inner text wrapper so its children become flex items */
+  .intro .intro__text { display: contents !important; }
+
+  /* Kill default heading/CTA margins so spacing is governed only by space-evenly */
+  .intro h1,
+  .intro h2,
+  .intro .intro__cta {
+    margin: 0 !important;
+    width: 100% !important;
+    text-align: left !important;
+  }
+
+  /* If you re-enable the headshot, place it first and center it */
+  .intro .intro__media { order: -1; align-self: center; }
+}
+
+
+
+/* Global utility: force specific text to light/dark contrast colors */
+.u-ld-contrast { color: #222325 !important; }  /* light mode */
+html.night .u-ld-contrast { color: #F6F5F7 !important; }  /* dark mode */
+
+/* Optional: a subdued variant you can use similarly */
+// .u-ld-subtle { color: #727376 !important; }
+// html.night .u-ld-subtle { color: #A9A9AB !important; }
+
+
+
+
+/* Hover underline colors for links */
+:root {
+  /* Light mode underline colors */
+  --hover-line-color: #2F6DE1; /* Change this to any color you want */
+  --hover-line-size: 2px;      /* Thickness of the underline */
+}
+
+html.night {
+  /* Dark mode underline colors */
+  --hover-line-color: #4B7AF7; /* Change this to any color you want */
+}
+
+/* Footer links underline on hover */
+.footer__links a:after {
+  background: var(--hover-line-color) !important;
+  height: var(--hover-line-size);
+}
+
+/* Section content links underline on hover */
+.section__content .underline-link:after {
+  background: var(--hover-line-color) !important;
+  height: var(--hover-line-size);
+}
+
+/* 404 page links underline on hover */
+.not-found a:after {
+  background: var(--hover-line-color) !important;
+  height: var(--hover-line-size);
+}
+
+
+
+/* Education images: control alignment and spacing */
+.education .job__image {
+  width: 100%;                   /* Full width container */
+  text-align: left;              /* Left-align image */
+  margin: 0;                     /* Remove default margins */
+  margin-bottom: var(--edu-img-gap, 20px); /* Gap between image and degree text */
+  max-width: min(100%, var(--img-max, 180px)); /* Respect image_max or default to 180px */
+}
+
+.education .job__image img {
+  display: block;                /* Block display prevents extra space */
+  width: 100%;                   /* Fill container width */
+  height: auto;                  /* Maintain aspect ratio */
+}
+
+/* Control education image gap site-wide */
+:root {
+  --edu-img-gap: 8px;           /* Default gap between image and degree */
+}
+
+/* Different gaps for different screen sizes (optional) */
+@media screen and (max-width: 768px) {
+  :root { --edu-img-gap: 8px; }
+}
+
+@media screen and (max-width: 480px) {
+  :root { --edu-img-gap: 8px; }
+}
+
+
+
+/* Internship images: control alignment and spacing (matches education) */
+.internship .job__image {
+  width: 100%;                   /* Full width container */
+  text-align: left;              /* Left-align image */
+  margin: 0;                     /* Remove default margins */
+  margin-bottom: var(--intern-img-gap, 8px); /* Gap between image and position text */
+  max-width: min(100%, var(--img-max, 180px)); /* Respect image_max or default to 180px */
+}
+
+.internship .job__image img {
+  display: block;                /* Block display prevents extra space */
+  width: 100%;                   /* Fill container width */
+  height: auto;                  /* Maintain aspect ratio */
+}
+
+/* Control internship image gap site-wide */
+:root {
+  --intern-img-gap: 8px;         /* Default gap between image and position */
+}
+
+/* Different gaps for different screen sizes (optional) */
+@media screen and (max-width: 768px) {
+  :root { --intern-img-gap: 8px; }
+}
+
+@media screen and (max-width: 480px) {
+  :root { --intern-img-gap: 8px; }
+}
+
+
+
+/* Allow arrow links to wrap and break lines on small screens */
+.arrow-link,
+.section .arrow-link,
+.project-detail .arrow-link,
+.profile .section__content .arrow-link,
+.education .job__description .arrow-link,
+.awards .job .arrow-link,
+.awards .job__description .arrow-link,
+.internship .job__position .arrow-link,
+.leadership .job__position .arrow-link {
+  display: inline !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+
+
+/* Stack time/date below title and align left on small screens */
+@media screen and (max-width: 600px) {
+  .education .time-place,
+  .internship .time-place,
+  .awards .time-place,
+  .leadership .time-place {
+    display: block !important;
+  }
+  .education .job__time,
+  .internship .job__time,
+  .awards .job__time,
+  .leadership .job__time {
+    display: block !important;
+    text-align: left !important;
+    margin-top: 0 !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  /* Leadership: stack position and time vertically */
+  .leadership .time-place {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 0 !important;
+    align-items: flex-start !important;
+  }
+  .leadership .job__company {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 0 !important;
+    float: none !important;
+    clear: both !important;
+    position: static !important;
+  }
+  .leadership .job__time {
+    display: block !important;
+    text-align: left !important;
+    margin-top: 0px !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+    position: static !important;
+    float: none !important;
+    clear: both !important;
+    white-space: normal !important;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  /* Leadership: adjust gap between time and description */
+  .leadership .job__time {
+    margin-bottom: 0px !important; /* Adjust this value for desired gap */
+  }
+  .leadership .job__position {
+    margin-top: 0 !important; /* Remove any extra gap above description */
+  }
+  .leadership .job__position p {
+    margin-top: 0 !important;
+  }
+}
+
+
+
+/* Responsive PDF viewer for all screen sizes */
+.pdf-container {
+  width: 100%;
+  max-width: var(--img-max, 800px);
+  margin: 0 auto 24px;
+  overflow: hidden;
+  border-radius: var(--img-radius, 36px);
+}
+
+.pdf-viewer {
+  width: 100% !important;
+  min-width: 0 !important;
+  border-radius: var(--img-radius, 36px);
+  background-color: #DDDDE1;
+  height: 600px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .pdf-viewer {
+    height: 400px !important;
+    border-radius: var(--img-radius-mobile, 20px);
+  }
+  .pdf-container {
+    border-radius: var(--img-radius-mobile, 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-viewer {
+    height: 280px !important;
+  }
+}
+
+
+
+/* Ensure bullets in certifications section use the same color as description */
+.certifications .project ul,
+.certifications .project ol,
+.certifications .project li {
+  color: var(--certs-desc-color) !important;
+  font-family: var(--certs-desc-family) !important;
+  font-size: var(--certs-desc-size) !important;
+  font-weight: var(--certs-desc-weight) !important;
+  font-style: var(--certs-desc-style) !important;
+}
+
+
+
+.professional-certificates .project ul,
+.professional-certificates .project ol,
+.professional-certificates .project li {
+  color: var(--pcerts-desc-color) !important;
+  font-family: var(--pcerts-desc-family) !important;
+  font-size: var(--pcerts-desc-size) !important;
+  font-weight: var(--pcerts-desc-weight) !important;
+  font-style: var(--pcerts-desc-style) !important;
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Typography - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* === Section titles (light & dark) — easy knobs === */
+html:not(.night) {
+  --section-title-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --section-title-size: 1.4rem;   /* edit size */
+  --section-title-weight: 400;      /* 400|500|700 */
+  --section-title-style: normal;    /* normal|italic */
+  --section-title-color: #222325;   /* light mode color */
+  --section-title-tracking: 2px;    /* optional letter-spacing */
+}
+
+html.night {
+  --section-title-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --section-title-size: 1.4rem;
+  --section-title-weight: 400;
+  --section-title-style: normal;
+  --section-title-color: #F6F5F7;   /* dark mode color */
+  --section-title-tracking: 2px;
+}
+
+/* Apply to all section names (PROJECTS, SKILLS, CERTIFICATIONS, etc.) */
+.section__title {
+  font-family: var(--section-title-family) !important;
+  font-size: var(--section-title-size) !important;
+  font-weight: var(--section-title-weight) !important;
+  font-style: var(--section-title-style) !important;
+  color: var(--section-title-color) !important;
+  letter-spacing: var(--section-title-tracking);
+  text-transform: uppercase; /* keep caps; remove if you want mixed case */
+}
+
+
+
+/* === Profile paragraphs (light mode) === */
+html:not(.night) {
+  --profile-p-size: 1rem;
+  --profile-p-weight: 400;      /* 400=regular, 700=bold */
+  --profile-p-style: normal;    /* normal | italic */
+  --profile-p-color: #727376;
+
+  /* links inside profile paragraphs */
+  --profile-link-weight: 700;
+  --profile-link-style: normal;
+  --profile-link-color: #222325;
+}
+
+/* === Profile paragraphs (dark mode) === */
+html.night {
+  --profile-p-size: 1rem;
+  --profile-p-weight: 400;
+  --profile-p-style: normal;
+  --profile-p-color: #A9A9AB;
+
+  --profile-link-weight: 700;
+  --profile-link-style: normal;
+  --profile-link-color: #F6F5F7;
+}
+
+/* Apply to Profile section paragraphs */
+.profile .section__content p {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--profile-p-size);
+  font-weight: var(--profile-p-weight);
+  font-style: var(--profile-p-style);
+  color: var(--profile-p-color);
+}
+
+/* Links inside Profile paragraphs (e.g., arrow-link or normal anchors) */
+.profile .section__content .arrow-link,
+.profile .section__content a {
+  font-size: inherit;
+  font-weight: var(--profile-link-weight);
+  font-style: var(--profile-link-style);
+  color: var(--profile-link-color);
+}
+
+
+
+/* === Projects (light mode only) typography and colors ===
+   Edit the values below to change the look of Name, Description, Used, and Read more */
+html:not(.night) {
+  /* Name (title) */
+  --proj-name-size: 1.4rem;
+  --proj-name-weight: 400;      /* 400=regular, 700=bold */
+  --proj-name-style: normal;    /* normal | italic */
+  --proj-name-color: #222325;   /* dark gray */
+
+  /* Description */
+  --proj-desc-size: 1rem;
+  --proj-desc-weight: 400;      /* 300=light, 400=regular */
+  --proj-desc-style: normal;    /* normal | italic */
+  --proj-desc-color: #727376;   /* body color */
+
+  /* "Read more" (arrow-link inside description) */
+  --proj-link-size: var(--proj-desc-size);  /* or 0.95rem */
+  --proj-link-weight: 700;                  /* 400=regular, 700=bold */
+  --proj-link-style: normal;                /* normal | italic */
+  --proj-link-color: #222325;               /* link blue */
+
+  /* Used (chips) */
+  --proj-used-size: 0.8rem;
+  --proj-used-weight: 700;      /* chip text usually bold */
+  --proj-used-style: normal;    /* normal | italic */
+  --proj-used-color: #2F6DE1;   /* chip border/text color */
+}
+
+/* Name (title) */
+html:not(.night) .other-projects .project__name-text {
+  font-family: "New York", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-name-size);
+  font-weight: var(--proj-name-weight);
+  font-style: var(--proj-name-style);
+  color: var(--proj-name-color);
+}
+
+/* Description */
+html:not(.night) .other-projects .project p {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-desc-size);
+  font-weight: var(--proj-desc-weight);
+  font-style: var(--proj-desc-style);
+  color: var(--proj-desc-color);
+}
+
+/* "Read more" link inside description */
+html:not(.night) .other-projects .project p .arrow-link {
+  font-size: var(--proj-link-size);
+  font-weight: var(--proj-link-weight);
+  font-style: var(--proj-link-style);
+  color: var(--proj-link-color);
+}
+
+/* Used (chips) */
+html:not(.night) .other-projects .project__used__item {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-used-size);
+  font-weight: var(--proj-used-weight);
+  font-style: var(--proj-used-style);
+  color: var(--proj-used-color);
+  border-color: var(--proj-used-color);
+}
+
+
+
+/* === Projects (dark mode only) typography and colors === */
+html.night {
+  /* Name (title) */
+  --proj-name-size: 1.4rem;
+  --proj-name-weight: 400;
+  --proj-name-style: normal;
+  --proj-name-color: #F6F5F7;   /* off-white */
+
+  /* Description */
+  --proj-desc-size: 1rem;
+  --proj-desc-weight: 400;
+  --proj-desc-style: normal;
+  --proj-desc-color: #A9A9AB;   /* slate */
+
+  /* "Read more" (arrow-link inside description) */
+  --proj-link-size: var(--proj-desc-size);
+  --proj-link-weight: 700;
+  --proj-link-style: normal;
+  --proj-link-color: #F6F5F7;   /* link blue for dark */
+
+  /* Used (chips) */
+  --proj-used-size: 0.8rem;
+  --proj-used-weight: 700;
+  --proj-used-style: normal;
+  --proj-used-color: #4B7AF7;   /* chip border/text */
+}
+
+/* Name (title) */
+html.night .other-projects .project__name-text {
+  font-family: "New York", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-name-size);
+  font-weight: var(--proj-name-weight);
+  font-style: var(--proj-name-style);
+  color: var(--proj-name-color);
+}
+
+/* Description */
+html.night .other-projects .project p {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-desc-size);
+  font-weight: var(--proj-desc-weight);
+  font-style: var(--proj-desc-style);
+  color: var(--proj-desc-color);
+}
+
+/* "Read more" link inside description */
+html.night .other-projects .project p .arrow-link {
+  font-size: var(--proj-link-size);
+  font-weight: var(--proj-link-weight);
+  font-style: var(--proj-link-style);
+  color: var(--proj-link-color);
+}
+
+/* Used (chips) */
+html.night .other-projects .project__used__item {
+  font-family: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: var(--proj-used-size);
+  font-weight: var(--proj-used-weight);
+  font-style: var(--proj-used-style);
+  color: var(--proj-used-color);
+  border-color: var(--proj-used-color);
+}
+
+
+
+/* === Skills (light mode) === */
+html:not(.night) {
+  --skills-h-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --skills-h-size: 1.4rem;
+  --skills-h-weight: 400;    /* 400|500|700 */
+  --skills-h-style: normal;  /* normal|italic */
+  --skills-h-color: #222325;
+
+  --skills-i-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --skills-i-size: 1rem;
+  --skills-i-weight: 400;    /* 400 regular */
+  --skills-i-style: normal;  /* normal|italic */
+  --skills-i-color: #727376;
+}
+
+/* === Skills (dark mode) === */
+html.night {
+  --skills-h-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --skills-h-size: 1.4rem;
+  --skills-h-weight: 400;
+  --skills-h-style: normal;
+  --skills-h-color: #F6F5F7;
+
+  --skills-i-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --skills-i-size: 1rem;
+  --skills-i-weight: 400;
+  --skills-i-style: normal;
+  --skills-i-color: #A9A9AB;
+}
+
+/* Apply to Skills headers and items */
+.skills .skillz__category__label {
+  font-family: var(--skills-h-family) !important;
+  font-size: var(--skills-h-size) !important;
+  font-weight: var(--skills-h-weight) !important;
+  font-style: var(--skills-h-style) !important;
+  color: var(--skills-h-color) !important;
+  /* keeps existing uppercase/letter-spacing from theme */
+}
+
+.skills .skillz__category__item {
+  font-family: var(--skills-i-family) !important;
+  font-size: var(--skills-i-size) !important;
+  font-weight: var(--skills-i-weight) !important;
+  font-style: var(--skills-i-style) !important;
+  color: var(--skills-i-color) !important;
+}
+
+
+
+/* === Certifications & Professional Certificates (light mode) === */
+html:not(.night) {
+  /* Certifications */
+  --certs-name-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, serif;
+  --certs-name-size: 1.4rem;
+  --certs-name-weight: 400;
+  --certs-name-style: normal;
+  --certs-name-color: #222325;
+
+  --certs-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --certs-desc-size: 1rem;
+  --certs-desc-weight: 400;
+  --certs-desc-style: normal;
+  --certs-desc-color: #727376;
+
+  --certs-link-weight: 700;
+  --certs-link-style: normal;
+  --certs-link-color: #222325;
+
+  /* Professional Certificates */
+  --pcerts-name-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, serif;
+  --pcerts-name-size: 1.4rem;
+  --pcerts-name-weight: 400;
+  --pcerts-name-style: normal;
+  --pcerts-name-color: #222325;
+
+  --pcerts-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --pcerts-desc-size: 1rem;
+  --pcerts-desc-weight: 400;
+  --pcerts-desc-style: normal;
+  --pcerts-desc-color: #727376;
+
+  --pcerts-link-weight: 700;
+  --pcerts-link-style: normal;
+  --pcerts-link-color: #222325;
+}
+
+/* === Certifications & Professional Certificates (dark mode) === */
+html.night {
+  /* Certifications */
+  --certs-name-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, serif;
+  --certs-name-size: 1.4rem;
+  --certs-name-weight: 400;
+  --certs-name-style: normal;
+  --certs-name-color: #F6F5F7;
+
+  --certs-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --certs-desc-size: 1rem;
+  --certs-desc-weight: 400;
+  --certs-desc-style: normal;
+  --certs-desc-color: #A9A9AB;
+
+  --certs-link-weight: 700;
+  --certs-link-style: normal;
+  --certs-link-color: #F6F5F7;
+
+  /* Professional Certificates */
+  --pcerts-name-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, serif;
+  --pcerts-name-size: 1.4rem;
+  --pcerts-name-weight: 400;
+  --pcerts-name-style: normal;
+  --pcerts-name-color: #F6F5F7;
+
+  --pcerts-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --pcerts-desc-size: 1rem;
+  --pcerts-desc-weight: 400;
+  --pcerts-desc-style: normal;
+  --pcerts-desc-color: #A9A9AB;
+
+  --pcerts-link-weight: 700;
+  --pcerts-link-style: normal;
+  --pcerts-link-color: #F6F5F7;
+}
+
+/* Apply: Certifications */
+.certifications.featured-projects .project__name-text {
+  font-family: var(--certs-name-family);
+  font-size: var(--certs-name-size);
+  font-weight: var(--certs-name-weight);
+  font-style: var(--certs-name-style);
+  color: var(--certs-name-color);
+}
+.certifications.featured-projects .project__caption p {
+  font-family: var(--certs-desc-family);
+  font-size: var(--certs-desc-size);
+  font-weight: var(--certs-desc-weight);
+  font-style: var(--certs-desc-style);
+  color: var(--certs-desc-color);
+}
+/* “See credential” link in description */
+.certifications.featured-projects .project__caption p .arrow-link {
+  font-size: inherit;
+  font-weight: var(--certs-link-weight);
+  font-style: var(--certs-link-style);
+  color: var(--certs-link-color);
+}
+
+/* Apply: Professional Certificates */
+.professional-certificates.featured-projects .project__name-text {
+  font-family: var(--pcerts-name-family);
+  font-size: var(--pcerts-name-size);
+  font-weight: var(--pcerts-name-weight);
+  font-style: var(--pcerts-name-style);
+  color: var(--pcerts-name-color);
+}
+.professional-certificates.featured-projects .project__caption p {
+  font-family: var(--pcerts-desc-family);
+  font-size: var(--pcerts-desc-size);
+  font-weight: var(--pcerts-desc-weight);
+  font-style: var(--pcerts-desc-style);
+  color: var(--pcerts-desc-color);
+}
+/* “See credential” link in description */
+.professional-certificates.featured-projects .project__caption p .arrow-link {
+  font-size: inherit;
+  font-weight: var(--pcerts-link-weight);
+  font-style: var(--pcerts-link-style);
+  color: var(--pcerts-link-color);
+}
+
+/* Keep arrows visible in featured captions */
+.certifications.featured-projects .project__caption .arrow-link:after,
+.professional-certificates.featured-projects .project__caption .arrow-link:after {
+  display: inline-block !important;
+}
+
+
+
+/* === Education (light mode) === */
+html:not(.night) {
+  /* Degree (e.degree → .job__company) */
+  --edu-degree-family: "New York", Georgia, "Times New Roman", serif;
+  --edu-degree-size: 1.4rem;
+  --edu-degree-weight: 400;     /* 400=regular, 600=semibold, 700=bold */
+  --edu-degree-style: normal;
+  --edu-degree-color: #222325;
+
+  /* Time (e.time → .job__time) */
+  --edu-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --edu-time-size: 1rem;
+  --edu-time-weight: 400;
+  --edu-time-style: normal;
+  --edu-time-color: #727376;
+
+  /* Description (e.description → .job__description) */
+  --edu-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --edu-desc-size: 1rem;
+  --edu-desc-weight: 400;
+  --edu-desc-style: normal;
+  --edu-desc-color: #727376;
+}
+
+/* === Education (dark mode) === */
+html.night {
+  --edu-degree-family: "New York", Georgia, "Times New Roman", serif;
+  --edu-degree-size: 1.4rem;
+  --edu-degree-weight: 400;
+  --edu-degree-style: normal;
+  --edu-degree-color: #F6F5F7;
+
+  --edu-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --edu-time-size: 1rem;
+  --edu-time-weight: 400;
+  --edu-time-style: normal;
+  --edu-time-color: #A9A9AB;
+
+  --edu-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --edu-desc-size: 1rem;
+  --edu-desc-weight: 400;
+  --edu-desc-style: normal;
+  --edu-desc-color: #A9A9AB;
+}
+
+/* Apply to Education */
+.education .job__company {
+  font-family: var(--edu-degree-family) !important;
+  font-size: var(--edu-degree-size) !important;
+  font-weight: var(--edu-degree-weight) !important;
+  font-style: var(--edu-degree-style) !important;
+  color: var(--edu-degree-color) !important;
+}
+
+.education .job__time {
+  font-family: var(--edu-time-family) !important;
+  font-size: var(--edu-time-size) !important;
+  font-weight: var(--edu-time-weight) !important;
+  font-style: var(--edu-time-style) !important;
+  color: var(--edu-time-color) !important;
+}
+
+.education .job__description,
+.education .job__description p {
+  font-family: var(--edu-desc-family) !important;
+  font-size: var(--edu-desc-size) !important;
+  font-weight: var(--edu-desc-weight) !important;
+  font-style: var(--edu-desc-style) !important;
+  color: var(--edu-desc-color) !important;
+}
+
+
+
+/* === Leadership (light mode) === */
+html:not(.night) {
+  /* Position (lead.position → .job__company) */
+  --lead-pos-family: "New York", Georgia, "Times New Roman", serif;
+  --lead-pos-size: 1.4rem;
+  --lead-pos-weight: 400;     /* 400=regular, 600=semibold, 700=bold */
+  --lead-pos-style: normal;
+  --lead-pos-color: #222325;
+
+  /* Time (lead.time → .job__time) */
+  --lead-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --lead-time-size: 1rem;
+  --lead-time-weight: 400;
+  --lead-time-style: normal;
+  --lead-time-color: #727376;
+
+  /* Description (lead.description → .job__position p) */
+  --lead-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --lead-desc-size: 1rem;
+  --lead-desc-weight: 400;
+  --lead-desc-style: normal;
+  --lead-desc-color: #727376;
+
+  /* Links INSIDE description */
+  --lead-link-weight: 700;
+  --lead-link-style: normal;
+  --lead-link-color: #222325;
+}
+
+/* === Leadership (dark mode) === */
+html.night {
+  --lead-pos-family: "New York", Georgia, "Times New Roman", serif;
+  --lead-pos-size: 1.4rem;
+  --lead-pos-weight: 400;
+  --lead-pos-style: normal;
+  --lead-pos-color: #F6F5F7;
+
+  --lead-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --lead-time-size: 1rem;
+  --lead-time-weight: 400;
+  --lead-time-style: normal;
+  --lead-time-color: #A9A9AB;
+
+  --lead-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --lead-desc-size: 1rem;
+  --lead-desc-weight: 400;
+  --lead-desc-style: normal;
+  --lead-desc-color: #A9A9AB;
+
+  --lead-link-weight: 700;
+  --lead-link-style: normal;
+  --lead-link-color: #F6F5F7;
+}
+
+/* Apply to Leadership */
+.leadership .job__company {
+  font-family: var(--lead-pos-family) !important;
+  font-size: var(--lead-pos-size) !important;
+  font-weight: var(--lead-pos-weight) !important;
+  font-style: var(--lead-pos-style) !important;
+  color: var(--lead-pos-color) !important;
+}
+
+.leadership .job__time {
+  font-family: var(--lead-time-family) !important;
+  font-size: var(--lead-time-size) !important;
+  font-weight: var(--lead-time-weight) !important;
+  font-style: var(--lead-time-style) !important;
+  color: var(--lead-time-color) !important;
+}
+
+.leadership .job__position,
+.leadership .job__position p {
+  font-family: var(--lead-desc-family) !important;
+  font-size: var(--lead-desc-size) !important;
+  font-weight: var(--lead-desc-weight) !important;
+  font-style: var(--lead-desc-style) !important;
+  color: var(--lead-desc-color) !important;
+}
+
+/* Links inside the description block */
+.leadership .job__position .arrow-link,
+.leadership .job__position a {
+  font-size: inherit !important;
+  font-weight: var(--lead-link-weight) !important;
+  font-style: var(--lead-link-style) !important;
+  color: var(--lead-link-color) !important;
+}
+
+
+
+/* === Awards (light mode) === */
+html:not(.night) {
+  --awards-name-family: "New York", Georgia, "Times New Roman", serif;
+  --awards-name-size: 1.4rem;
+  --awards-name-weight: 400;
+  --awards-name-style: normal;
+  --awards-name-color: #222325;
+
+  --awards-date-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --awards-date-size: 1rem;
+  --awards-date-weight: 400;
+  --awards-date-style: normal;
+  --awards-date-color: #727376;
+
+  --awards-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --awards-desc-size: 1rem;
+  --awards-desc-weight: 400;
+  --awards-desc-style: normal;
+  --awards-desc-color: #727376;
+
+  --awards-link-weight: 700;
+  --awards-link-style: normal;
+  --awards-link-color: #222325;
+}
+
+/* === Awards (dark mode) === */
+html.night {
+  --awards-name-family: "New York", Georgia, "Times New Roman", serif;
+  --awards-name-size: 1.4rem;
+  --awards-name-weight: 400;
+  --awards-name-style: normal;
+  --awards-name-color: #F6F5F7;
+
+  --awards-date-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --awards-date-size: 1rem;
+  --awards-date-weight: 400;
+  --awards-date-style: normal;
+  --awards-date-color: #A9A9AB;
+
+  --awards-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --awards-desc-size: 1rem;
+  --awards-desc-weight: 400;
+  --awards-desc-style: normal;
+  --awards-desc-color: #A9A9AB;
+
+  --awards-link-weight: 700;
+  --awards-link-style: normal;
+  --awards-link-color: #F6F5F7;
+}
+
+/* Apply: award (name), date, description, and links */
+.awards .job__company {
+  font-family: var(--awards-name-family) !important;
+  font-size: var(--awards-name-size) !important;
+  font-weight: var(--awards-name-weight) !important;
+  font-style: var(--awards-name-style) !important;
+  color: var(--awards-name-color) !important;
+}
+
+.awards .job__time {
+  font-family: var(--awards-date-family) !important;
+  font-size: var(--awards-date-size) !important;
+  font-weight: var(--awards-date-weight) !important;
+  font-style: var(--awards-date-style) !important;
+  color: var(--awards-date-color) !important;
+}
+
+.awards .job p,
+.awards .job__description,
+.awards .job__description p {
+  font-family: var(--awards-desc-family) !important;
+  font-size: var(--awards-desc-size) !important;
+  font-weight: var(--awards-desc-weight) !important;
+  font-style: var(--awards-desc-style) !important;
+  color: var(--awards-desc-color) !important;
+}
+
+/* Links inside Awards description */
+.awards .job p a,
+.awards .job__description .arrow-link,
+.awards .job__description a {
+  font-size: inherit !important;
+  font-weight: var(--awards-link-weight) !important;
+  font-style: var(--awards-link-style) !important;
+  color: var(--awards-link-color) !important;
+}
+
+
+
+/* === Internship (light mode) === */
+html:not(.night) {
+  /* Position (intern.position → .job__company) */
+  --intern-pos-family: "New York", Georgia, "Times New Roman", serif;
+  --intern-pos-size: 1.4rem;
+  --intern-pos-weight: 400;     /* 400|600|700 */
+  --intern-pos-style: normal;
+  --intern-pos-color: #222325;
+
+  /* Time (intern.time → .job__time) */
+  --intern-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --intern-time-size: 1rem;
+  --intern-time-weight: 400;
+  --intern-time-style: normal;
+  --intern-time-color: #727376;
+
+  /* Description (intern.description → .job__position) */
+  --intern-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --intern-desc-size: 1rem;
+  --intern-desc-weight: 400;
+  --intern-desc-style: normal;
+  --intern-desc-color: #727376;
+
+  /* Links inside description */
+  --intern-link-weight: 700;
+  --intern-link-style: normal;
+  --intern-link-color: #222325;
+}
+
+/* === Internship (dark mode) === */
+html.night {
+  --intern-pos-family: "New York", Georgia, "Times New Roman", serif;
+  --intern-pos-size: 1.4rem;
+  --intern-pos-weight: 400;
+  --intern-pos-style: normal;
+  --intern-pos-color: #F6F5F7;
+
+  --intern-time-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --intern-time-size: 1rem;
+  --intern-time-weight: 400;
+  --intern-time-style: normal;
+  --intern-time-color: #A9A9AB;
+
+  --intern-desc-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --intern-desc-size: 1rem;
+  --intern-desc-weight: 400;
+  --intern-desc-style: normal;
+  --intern-desc-color: #A9A9AB;
+
+  --intern-link-weight: 700;
+  --intern-link-style: normal;
+  --intern-link-color: #F6F5F7;
+}
+
+/* Apply: Internship */
+.internship .job__company {
+  font-family: var(--intern-pos-family) !important;
+  font-size: var(--intern-pos-size) !important;
+  font-weight: var(--intern-pos-weight) !important;
+  font-style: var(--intern-pos-style) !important;
+  color: var(--intern-pos-color) !important;
+}
+
+.internship .job__time {
+  font-family: var(--intern-time-family) !important;
+  font-size: var(--intern-time-size) !important;
+  font-weight: var(--intern-time-weight) !important;
+  font-style: var(--intern-time-style) !important;
+  color: var(--intern-time-color) !important;
+}
+
+.internship .job__position,
+.internship .job__position p {
+  font-family: var(--intern-desc-family) !important;
+  font-size: var(--intern-desc-size) !important;
+  font-weight: var(--intern-desc-weight) !important;
+  font-style: var(--intern-desc-style) !important;
+  color: var(--intern-desc-color) !important;
+}
+
+/* Links inside Internship description */
+.internship .job__position .arrow-link,
+.internship .job__position a {
+  font-size: inherit !important;
+  font-weight: var(--intern-link-weight) !important;
+  font-style: var(--intern-link-style) !important;
+  color: var(--intern-link-color) !important;
+}
+
+
+
+/* === Footer typography knobs === */
+html:not(.night) {
+  /* copyright lines */
+  --footer-copy-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --footer-copy-size: 1rem;
+  --footer-copy-weight: 400;
+  --footer-copy-style: normal;
+  --footer-copy-color: #222325;
+
+  /* link names (Resume, LinkedIn, GitHub, Email) */
+  --footer-link-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --footer-link-size: 1rem;
+  --footer-link-weight: 700;   /* override theme if you like */
+  --footer-link-style: normal;
+  --footer-link-color: #2F6DE1; /* or #222325 */
+}
+
+html.night {
+  --footer-copy-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --footer-copy-size: 1rem;
+  --footer-copy-weight: 400;
+  --footer-copy-style: normal;
+  --footer-copy-color: #F6F5F7;
+
+  --footer-link-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --footer-link-size: 1rem;
+  --footer-link-weight: 700;
+  --footer-link-style: normal;
+  --footer-link-color: #4B7AF7; /* readable blue on dark */
+}
+
+/* Apply to footer texts */
+.footer__copyright {
+  font-family: var(--footer-copy-family) !important;
+  font-size: var(--footer-copy-size) !important;
+  font-weight: var(--footer-copy-weight) !important;
+  font-style: var(--footer-copy-style) !important;
+  color: var(--footer-copy-color) !important;
+}
+
+/* Apply to link labels (span.text) */
+.footer__links a .text {
+  font-family: var(--footer-link-family) !important;
+  font-size: var(--footer-link-size) !important;
+  font-weight: var(--footer-link-weight) !important;
+  font-style: var(--footer-link-style) !important;
+  color: var(--footer-link-color) !important;
+  letter-spacing: normal; /* optional */
+}
+
+
+
+/* 404 page typography knobs */
+html:not(.night) .not-found,
+html:not(.night) .not-found .notfound-message {
+  font-family: "New York", Georgia, "Times New Roman", serif !important;
+  font-size: 1.4rem !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  color: #727376 !important;
+}
+
+html.night .not-found,
+html.night .not-found .notfound-message {
+  font-family: "New York", Georgia, "Times New Roman", serif !important;
+  font-size: 1.4rem !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+  color: #A9A9AB !important;
+}
+
+/* 404 page link styling */
+html:not(.night) .not-found a {
+  color: #2F6DE1 !important;
+  font-weight: 400 !important;
+}
+
+html.night .not-found a {
+  color: #4B7AF7 !important;
+  font-weight: 400 !important;
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Sub-pages - - - - - - - - - - - - - - - - - - - - */
+
+
+
+   .project-detail {
+    /* Keep the developer's section padding/gutters */
+    display: block;              /* ensure single column behavior */
+  }
+  
+  /* Inner content column uses the same max width as other sections */
+  .project-detail__content {
+    max-width: 650px;
+    width: 100%;
+  }
+  
+  /* ---- Global knobs (tweak these once) ---- */
+  :root {
+    /* Title + body type sizes for project pages */
+    --project-title-size: 2rem;          /* change to 2.25rem, etc. */
+    --project-body-size: 1rem;
+  
+    /* Global body image max width */
+    --project-body-img-max: 900px;       /* you can change this globally */
+  }
+  
+  /* Page title & text sizes (can be changed globally via the vars above) */
+  .project-detail__title {
+    font-size: var(--project-title-size);
+    line-height: 1.2;
+    margin: 20px 0 10px;
+  }
+  
+  .project-detail__summary,
+  .project-detail__body {
+    font-size: var(--project-body-size);
+  }
+  
+  /* Tags (simple chips) */
+  .project-detail__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0;
+    margin: 0 0 10px;
+    list-style: none;
+  }
+  .project-detail__tags .tag {
+    display: inline-block;
+    padding: 2px 7px;
+    font-family: Inconsolata, monospace;
+    font-size: .75rem;
+    font-weight: 700;
+    border: 1px solid #007bff;
+    color: #007bff;
+    border-radius: 3px;
+  }
+  
+  /* CTA uses the site's arrow-link style */
+  .project-detail__cta { margin: 8px 0 18px; }
+  
+  /* ---- Body images (non-hero) ---- */
+  /* Centered, rounded, responsive.
+     Default max width is the global var, but can be overridden per-image. */
+  .project-detail__body img {
+    display: block;
+    margin: 18px auto;                 /* centered */
+    width: 100%;
+    height: auto;
+    max-width: min(100%, var(--img-max, var(--project-body-img-max)));
+    border-radius: 32px;               /* same 32px corner radius */
+  }
+  
+  /* Make markdown images not overflow on tiny screens */
+  @media (max-width: 480px) {
+    .project-detail__body img {
+      border-radius: 24px; /* optional, slightly smaller radius on phones */
+    }
+  }
+
+/* Back link above hero — reuse the site's arrow but flip it to point left */
+.project-detail__nav { margin: 0 0 16px; }
+
+/* The default .arrow-link uses :after for a right arrow.
+   For "Back", hide :after and show a flipped :before instead. */
+.arrow-link--back:after { display: none; }
+
+.arrow-link--back {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.arrow-link--back:before {
+  content: '';
+  position: relative;
+  bottom: 2px;
+  margin-right: 15px;
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+  vertical-align: middle;
+  background: url(../img/arrow.png) no-repeat center;
+  background-size: 100%;
+  transform: scaleX(-1);                 /* flip horizontally */
+  transition: transform .2s ease-in-out; /* match site feel */
+}
+
+/* Move the left-arrow LEFT on hover */
+.arrow-link--back:hover:before {
+  transform: scaleX(-1) translateX(7px);
+}
+
+/* ========== Project hero: full-bleed, fixed height, center-cropped ========== */
+
+/* Pull the hero out of the section gutters to span edge-to-edge */
+.project-hero {
+  /* Make the element extend to the viewport edges, regardless of parent padding */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+
+  /* Fixed height (tweak globally here) */
+  --project-hero-height: clamp(220px, 45vh, 520px);
+  height: var(--project-hero-height);
+
+  /* Optional: if you want zero rounding on the hero */
+  border-radius: 0;
+  overflow: hidden; /* hide cropped parts */
+}
+
+/* Make the image behave like a cover photo */
+.project-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* crop to fill the box */
+  object-position: center;  /* crop from the center */
+}
+
+/* Optional: adjust hero height on very small screens */
+@media (max-width: 480px) {
+  .project-hero {
+    --project-hero-height: 220px; /* or any value you like */
+  }
+}
+
+/* Full-bleed hero image like a cover photo */
+.project-hero {
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  width: 100vw;
+
+  --project-hero-height: clamp(220px, 45vh, 520px);
+  height: var(--project-hero-height);
+
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.project-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Space between the metadata block (title/tags/summary/repo) and the body */
+.project-detail__body {
+  margin-top: 48px; /* tweak to taste (e.g., 24–40px) */
+}
+
+.project-detail__links { margin: 12px 0 18px; }
+.project-detail__link  { margin: 6px 0; }
+
+:root{
+  --swup-duration: 280ms;
+  --swup-ease: cubic-bezier(.22,.61,.36,1);
+}
+
+html.is-animating .swup-transition { will-change: opacity; }
+
+@keyframes swupFadeIn { from {opacity: 0} to {opacity: 1} }
+@keyframes swupFadeOut{ from {opacity: 1} to {opacity: 0} }
+
+/* Swup v4 adds is-leaving / is-entering to the container during swaps */
+html.is-animating .swup-transition.is-leaving {
+  animation: swupFadeOut var(--swup-duration) var(--swup-ease) forwards;
+}
+html.is-animating .swup-transition.is-entering {
+  animation: swupFadeIn  var(--swup-duration) var(--swup-ease) forwards;
+}
+
+/* Ensure the toggle is always above content (including full-bleed hero) */
+.switch-wrapper {
+  position: fixed;   /* not absolute */
+  top: 20px;
+  right: 30px;
+  z-index: 2000;
+}
+
+.project-hero { position: relative; z-index: 0; }
+
+/* Subpage content: center the column below the hero */
+:root {
+  --subpage-max-width: 700px; /* tweak to your preferred column width */
+}
+
+.project-detail__content {
+  max-width: var(--subpage-max-width);
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left; /* keep text left-aligned while the column is centered */
+}
+
+
+
+/* === Consistent spacing across homepage and subpages === */
+
+/* 1. Use the same --section-gap for all vertical spacing */
+:root {
+  --section-gap: 100px; /* Main desktop spacing */
+}
+
+/* 2. Make subpage metadata → body gap match the section gaps */
+.project-detail__body {
+  margin-top: var(--section-gap) !important; /* Force consistent spacing */
+}
+
+/* 3. Add space between the subpage content and the footer */
+.project-detail.section {
+  padding-bottom: 0; /* Remove default padding */
+  margin-bottom: var(--section-gap) !important; /* Force consistent spacing */
+}
+
+/* 4. Keep responsive spacing consistent */
+@media screen and (max-width: 768px) {
+  :root {
+    --section-gap: 70px; /* Tablet spacing */
+  }
+}
+
+@media screen and (max-width: 480px) {
+  :root {
+    --section-gap: 50px; /* Mobile spacing */
+  }
+}
+
+
+
+/* PDF viewer styling */
+.pdf-container {
+  width: 100%;
+  max-width: var(--img-max, 800px);
+  margin: 0 auto 24px;
+  overflow: hidden;
+  border-radius: var(--img-radius, 36px);
+}
+
+.pdf-viewer {
+  border-radius: var(--img-radius, 36px);
+  background-color: #DDDDE1;
+
+}
+
+html.night .pdf-viewer {
+  background-color: #727376;
+}
+
+@media (max-width: 480px) {
+  .pdf-container {
+    border-radius: 20px;
+  }
+  .pdf-viewer {
+    border-radius: 20px;
+    height: 450px;
+  }
+}
+
+/* PDF fallback link styling */
+.pdf-fallback {
+  font-size: 0.8rem;
+  margin-top: 8px;
+  text-align: center;
+  color: #222325;
+}
+
+html.night .pdf-fallback {
+  color: #F6F5F7;
+}
+
+
+
+/* Mobile PDF alternative */
+.pdf-preview-box {
+  position: relative;
+  background: #DDDDE1;  /* Same as desktop pdf viewer */
+  border-radius: var(--img-radius-mobile, 20px);
+  padding: 30px 20px;
+  text-align: center;
+  margin: 0 auto 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+html.night .pdf-preview-box {
+  background: #727376;  /* Same as desktop night mode */
+}
+
+.pdf-mobile-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+}
+
+.pdf-mobile-icon svg {
+  fill: #222325;  /* Match fallback text color */
+}
+
+html.night .pdf-mobile-icon svg {
+  fill: #F6F5F7;  /* Match night mode text */
+}
+
+.pdf-mobile-title {
+  font-family: var(--sub-title-family);
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: #222325;  /* Match fallback text color */
+}
+
+html.night .pdf-mobile-title {
+  color: #F6F5F7;  /* Match night mode text */
+}
+
+.pdf-mobile-desc {
+  font-size: 0.8rem;  /* Match fallback font size */
+  margin: 0;
+  color: #727376;  /* Slightly muted from main text */
+}
+
+html.night .pdf-mobile-desc {
+  color: #A9A9AB;  /* Slightly muted in dark mode */
+}
+
+
+
+/* Video container styling */
+.video-container {
+  width: 100%;
+  max-width: var(--img-max, 800px);
+  margin: 0 auto 24px;
+  overflow: hidden;
+  border-radius: var(--img-radius, 36px);
+}
+
+.video-player {
+  border-radius: var(--img-radius, 36px);
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: #000;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .video-container {
+    border-radius: var(--img-radius-mobile, 20px);
+  }
+  .video-player {
+    border-radius: var(--img-radius-mobile, 20px);
+  }
+}
+
+
+
+/* Remove gap between hero image and content (stronger override) */
+.project-detail .project-hero + .project-detail__content {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* Debug any hidden spacing (optional) */
+.project-hero {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Target the first element inside content to remove any top margin it might have */
+.project-detail__content > *:first-child {
+  margin-top: 0 !important;
+}
+
+
+
+/* Subpage list styling */
+.project-detail__body ul,
+.project-detail__body ol {
+  margin: 0 0 20px 20px;
+  padding-left: 10px;
+  font-family: var(--sub-body-family);
+  font-size: var(--sub-body-size);
+  line-height: var(--sub-body-line);
+  font-weight: var(--sub-body-weight);
+  color: var(--sub-body-color);
+}
+
+.project-detail__body li {
+  margin-bottom: 6px;
+}
+
+/* Specific styling for bullet lists */
+.project-detail__body ul {
+  list-style: disc;
+}
+
+/* Specific styling for numbered lists */
+.project-detail__body ol {
+  list-style: decimal;
+}
+
+/* Dark mode support */
+html.night .project-detail__body ul,
+html.night .project-detail__body ol {
+  color: var(--sub-body-color);
+}
+
+
+
+/* Equation styling */
+.equation {
+  margin: 20px 0;
+  text-align: center;
+  overflow-x: auto;
+}
+
+.MathJax {
+  font-size: 1.4rem !important;
+}
+
+
+
+/* Scientific tables styling */
+.architecture-table, .evaluation-table {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+}
+
+.architecture-table caption, .evaluation-table caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: var(--sub-title-color);
+}
+
+.architecture-table th, .evaluation-table th,
+.architecture-table td, .evaluation-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.architecture-table th, .evaluation-table th {
+  background-color: #f2f2f2;
+  color: var(--sub-title-color);
+}
+
+html.night .architecture-table th, 
+html.night .evaluation-table th {
+  background-color: #333;
+  color: var(--sub-title-color);
+}
+
+html.night .architecture-table td, 
+html.night .evaluation-table td,
+html.night .architecture-table, 
+html.night .evaluation-table {
+  border-color: #555;
+}
+
+
+
+/* Equation styling */
+.equation {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.MathJax {
+  font-size: 1.0rem !important;
+}
+
+@media (max-width: 768px) {
+  .MathJax {
+    font-size: 1.0rem !important;
+  }
+}
+
+/* Make MathJax match caption font size */
+.project-detail__body figcaption .MathJax {
+  font-size: 0.8rem !important; /* Match the caption font size */
+}
+
+@media (max-width: 480px) {
+  .project-detail__body figcaption .MathJax {
+    font-size: 0.75rem !important; /* Slightly smaller on mobile */
+  }
+}
+
+
+
+/* Parallax hero effect */
+.project-hero--parallax {
+  position: relative;
+  overflow: hidden;
+}
+
+.project-hero--parallax img {
+  position: absolute;
+  top: -20%;
+  width: 100%;
+  height: 140%;
+  object-fit: cover;
+  object-position: center;
+  will-change: transform;
+  transition: transform 0.05s linear;
+}
+
+/* Force content visibility on page load */
+html, body {
+  height: auto !important;
+  min-height: 100%;
+}
+
+/* Ensure project content is always visible */
+.project-detail__content {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Sub-pages typography - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* === Subpage "Back" link typography === */
+html:not(.night) {
+  --back-font-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --back-font-size: 1rem;      /* tweak */
+  --back-font-weight: 400;     /* 400|700 */
+  --back-font-style: normal;   /* normal|italic */
+  --back-font-color: #222325;
+}
+html.night {
+  --back-font-family: "New York", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --back-font-size: 1rem;
+  --back-font-weight: 400;
+  --back-font-style: normal;
+  --back-font-color: #F6F5F7;
+}
+
+/* Apply to the Back link under the hero */
+.project-detail__nav .arrow-link--back {
+  font-family: var(--back-font-family) !important;
+  font-size:   var(--back-font-size)   !important;
+  font-weight: var(--back-font-weight) !important;
+  font-style:  var(--back-font-style)  !important;
+  color:       var(--back-font-color)  !important;
+}
+
+/* Use the same global arrow sizing/gap as the rest of the site */
+.project-detail__nav .arrow-link--back:before {
+  margin-right: var(--arrow-gap, 10px) !important; /* same gap as .section .arrow-link */
+  width:        var(--arrow-size, 15px) !important;
+  height:       var(--arrow-size, 15px) !important;
+  bottom:       var(--arrow-baseline, 0.1em) !important;
+  background-image: var(--arrow-img) !important;   /* light/dark asset already set */
+}
+
+
+
+/* === Subpage (light mode) — hero, title, tags, summary, links, body === */
+html:not(.night) {
+  /* Hero */
+  --sub-hero-height: clamp(240px, 45vh, 520px);
+
+  /* Title */
+  --sub-title-family: "New York", Georgia, "Times New Roman", serif;
+  --sub-title-size: 2.4rem;
+  --sub-title-weight: 400;
+  --sub-title-style: normal;
+  --sub-title-color: #222325;
+
+  /* Tags (chips) */
+  --sub-tag-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-tag-size: 0.8rem;
+  --sub-tag-weight: 700;
+  --sub-tag-style: normal;
+  --sub-tag-color: #2F6DE1;
+
+  /* Summary */
+  --sub-summary-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-summary-size: 1rem;
+  --sub-summary-weight: 400;
+  --sub-summary-style: normal;
+  --sub-summary-color: #727376;
+
+  /* Links */
+  --sub-link-weight: 700;
+  --sub-link-style: normal;
+  --sub-link-color: #222325;
+
+  /* Body text */
+  --sub-body-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-body-size: 1rem;
+  --sub-body-line: 1.55;
+  --sub-body-weight: 400;
+  --sub-body-style: normal;
+  --sub-body-color: #727376;
+}
+
+/* === Subpage (dark mode) === */
+html.night {
+  --sub-hero-height: clamp(240px, 45vh, 520px);
+
+  --sub-title-family: "New York", Georgia, "Times New Roman", serif;
+  --sub-title-size: 2.4rem;
+  --sub-title-weight: 400;
+  --sub-title-style: normal;
+  --sub-title-color: #F6F5F7;
+
+  --sub-tag-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-tag-size: 0.8rem;
+  --sub-tag-weight: 700;
+  --sub-tag-style: normal;
+  --sub-tag-color: #4B7AF7;
+
+  --sub-summary-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-summary-size: 1rem;
+  --sub-summary-weight: 400;
+  --sub-summary-style: normal;
+  --sub-summary-color: #A9A9AB;
+
+  --sub-link-weight: 700;
+  --sub-link-style: normal;
+  --sub-link-color: #F6F5F7;
+
+  --sub-body-family: "SF Pro Text", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --sub-body-size: 1rem;
+  --sub-body-line: 1.55;
+  --sub-body-weight: 400;
+  --sub-body-style: normal;
+  --sub-body-color: #A9A9AB;
+}
+
+/* Apply hero height on subpages */
+.project-detail { --project-hero-height: var(--sub-hero-height); }
+
+/* Apply title/tags/summary/links/body styles */
+.project-detail__title {
+  font-family: var(--sub-title-family);
+  font-size: var(--sub-title-size);
+  font-weight: var(--sub-title-weight);
+  font-style: var(--sub-title-style);
+  color: var(--sub-title-color);
+}
+
+.project-detail__tags .tag {
+  font-family: var(--sub-tag-family);
+  font-size: var(--sub-tag-size);
+  font-weight: var(--sub-tag-weight);
+  font-style: var(--sub-tag-style);
+  color: var(--sub-tag-color);
+}
+
+.project-detail__summary {
+  font-family: var(--sub-summary-family);
+  font-size: var(--sub-summary-size);
+  font-weight: var(--sub-summary-weight);
+  font-style: var(--sub-summary-style);
+  color: var(--sub-summary-color);
+}
+
+.project-detail .arrow-link {
+  font-size: inherit;
+  font-weight: var(--sub-link-weight);
+  font-style: var(--sub-link-style);
+  color: var(--sub-link-color);
+}
+
+.project-detail__content,
+.project-detail__body,
+.project-detail__body p {
+  font-family: var(--sub-body-family);
+  font-size: var(--sub-body-size);
+  line-height: var(--sub-body-line);
+  font-weight: var(--sub-body-weight);
+  font-style: var(--sub-body-style);
+  color: var(--sub-body-color);
+}
+
+
+
+/* Add to your css/main.css file */
+
+/* Headings inside project summary */
+.project-detail__body h1 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-size: 2.0rem;
+  font-weight: 400;
+  color: #222325;
+}
+
+.project-detail__body h2 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #222325;
+}
+
+.project-detail__body h3 {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #222325;
+}
+
+/* Dark mode variants */
+html.night .project-detail__body h1,
+html.night .project-detail__body h2,
+html.night .project-detail__body h3 {
+  color: #F6F5F7;
+}
+
+
+
+/* Add to css/main.css */
+
+/* Image figure container with caption styling */
+.project-detail__body figure {
+  margin: 24px auto;         /* centered with consistent vertical spacing */
+  width: 100%;               
+  max-width: var(--img-max, 100%); /* respects img-max variable or defaults to full width */
+  display: block;            /* ensures proper block layout */
+}
+
+/* Maintain existing image styling */
+.project-detail__body figure img {
+  margin-bottom: 12px;       /* space between image and caption */
+  margin-top: 0;             /* override the default img margins */
+  border-radius: var(--img-radius, 36px);
+}
+
+/* Caption styling */
+.project-detail__body figcaption {
+  font-family: "SF Pro Text", -apple-system, system-ui, sans-serif;
+  font-size: 0.8rem;         /* slightly smaller than body text */
+  font-weight: 400;          /* regular weight */
+  font-style: normal;        
+  color: #727376;            /* subdued gray color */
+  line-height: 1.4;
+  text-align: left;          /* left-aligned text */
+  width: 100%;               /* full width of the figure container */
+  padding: 0 4px;            /* slight inset from image edges */
+}
+
+/* Dark mode support */
+html.night .project-detail__body figcaption {
+  color: #A9A9AB;            /* lighter gray for dark mode */
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 480px) {
+  .project-detail__body figcaption {
+    font-size: 0.85rem;      /* slightly smaller on mobile */
+  }
+}
+
+
+
+/* Custom tags for subpages */
+tag {
+  display: inline-block;
+  padding: 2px 7px;
+  margin: 3px 3px 3px 0;
+  font-family: "SF Pro Text", system-ui, -apple-system, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 3px;
+  color: var(--sub-tag-color, #2F6DE1);
+  border: 1px solid var(--sub-tag-color, #2F6DE1);
+  background: transparent;
+}
+
+html.night tag {
+  color: var(--sub-tag-color, #4B7AF7);
+  border-color: var(--sub-tag-color, #4B7AF7);
+}
+
+
+
+/* Style <title> like a proper page title */
+title {
+  display: block;
+  font-family: var(--sub-title-family, "New York", Georgia, serif);
+  font-size: var(--sub-title-size, 2.4rem);
+  font-weight: var(--sub-title-weight, 400);
+  font-style: var(--sub-title-style, normal);
+  color: var(--sub-title-color, #222325);
+  margin: 20px 0 10px;
+  line-height: 1.2;
+}
+
+html.night title {
+  color: var(--sub-title-color, #F6F5F7);
+}
+
+
+
+/* Custom horizontal line for light and dark mode */
+.hr-custom {
+  border: none;
+  border-top: 1px solid #D7D7D9; /* Light mode color */
+  width: 100%;
+}
+
+html.night .hr-custom {
+  border-top: 1px solid #727376; /* Dark mode color */
+}
+
+
+
+/* Light mode (already present) */
+.language-code {
+  background: #DDDDE1;
+  color: #222325;
+  font-family: "SF Mono", Inconsolata, monospace;
+  font-size: 0.8em;
+  font-weight: 400;
+  font-style: normal;
+  border-radius: 12px;
+  padding: 16px;
+  display: block;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+
+}
+
+/* Dark mode override */
+html.night .language-code {
+  background: #727376;
+  color: #F6F5F7;
+}
+
+
+
+u, a, .break-url {
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Intro section - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* 1. SCOPE YOUR CSS VARIABLES */
+/* Instead of defining them at html:not(.night) level, scope them to the intro */
+.intro {
+  /* Define variables only within .intro's scope */
+  --intro-hello-family: "New York", Georgia, "Times New Roman", serif;
+  --intro-hello-size: 2.4rem;
+  --intro-hello-weight: 400;
+  --intro-hello-style: normal;
+  --intro-hello-color: #222325;
+  
+  --intro-tagline-family: "New York", Georgia, "Times New Roman", serif;
+  --intro-tagline-size: 2.4rem;
+  --intro-tagline-weight: 400;
+  --intro-tagline-style: normal;
+  --intro-tagline-color: #727376;
+  
+  --intro-cta-family: "SF Pro Text", system-ui, -apple-system, sans-serif;
+  --intro-cta-size: 1.4rem;
+  --intro-cta-weight: 700;
+  --intro-cta-style: normal;
+  --intro-cta-color: #222325;
+
+  --intro-photo-radius: 0px; /* Add your desired border radius */
+}
+
+/* Dark mode variables within .intro */
+html.night .intro {
+  --intro-hello-color: #F6F5F7;
+  --intro-tagline-color: #A9A9AB;
+  --intro-cta-color: #F6F5F7;
+}
+
+/* 2. APPLY STYLES WITH STRONG SPECIFICITY */
+/* Target the exact elements with very specific selectors */
+.intro .intro__hello {
+  font-family: var(--intro-hello-family);
+  font-size: var(--intro-hello-size);
+  font-weight: var(--intro-hello-weight);
+  font-style: var(--intro-hello-style);
+  color: var(--intro-hello-color);
+}
+
+.intro .intro__tagline {
+  font-family: var(--intro-tagline-family);
+  font-size: var(--intro-tagline-size);
+  font-weight: var(--intro-tagline-weight);
+  font-style: var(--intro-tagline-style);
+  color: var(--intro-tagline-color);
+}
+
+.intro .intro__cta .arrow-link {
+  font-family: var(--intro-cta-family);
+  font-size: var(--intro-cta-size);
+  font-weight: var(--intro-cta-weight);
+  font-style: var(--intro-cta-style);
+  color: var(--intro-cta-color);
+}
+
+/* 3. HEADSHOT CORNER RADIUS - TARGET VERY SPECIFICALLY */
+.intro .intro__media .intro__photo {
+  border-radius: var(--intro-photo-radius);
+}
+
+/* Remove bold styling and set specific colors for name in intro */
+.intro__tagline .name {
+  font-weight: inherit; /* Remove bold styling, inherit from parent */
+}
+
+/* Light mode color for the name */
+html:not(.night) .intro__tagline .name {
+  color: #222325;
+}
+
+/* Dark mode color for the name */
+html.night .intro__tagline .name {
+  color: #F6F5F7;
+}
+
+
+
+/* Intro CTA knobs (scoped to Intro only) */
+.intro {
+  /* icon image size */
+  --intro-icon-size: 48px;
+
+  /* horizontal space between icons */
+  --intro-icons-gap: 18px;
+
+  /* vertical gap between "Let's connect!" and the icon row */
+  --intro-icons-top-gap: 10px;
+
+  /* "Let's connect!" typography */
+  --intro-contact-family: "New York", system-ui, -apple-system, sans-serif;
+  --intro-contact-size: 2.4rem;
+  --intro-contact-weight: 400;
+  --intro-contact-style: normal;
+  --intro-contact-color: #222325;
+
+  /* Icon label (on hover) typography */
+  --intro-label-family: "New York", system-ui, -apple-system, sans-serif;
+  --intro-label-size: 1.4rem;
+  --intro-label-weight: 400;
+  --intro-label-style: normal;
+  --intro-label-color: #2F6DE1;
+}
+
+/* Dark mode overrides for the intro CTA */
+html.night .intro {
+  --intro-contact-color: #F6F5F7;
+  --intro-label-color: #4B7AF7;
+}
+
+/* Apply: "Let's connect!" text */
+.intro .intro__contact {
+  font-family: var(--intro-contact-family);
+  font-size: var(--intro-contact-size);
+  font-weight: var(--intro-contact-weight);
+  font-style: var(--intro-contact-style);
+  color: var(--intro-contact-color);
+  margin: 0;                   /* keep the top gap controlled by --intro-icons-top-gap */
+  align-self: flex-start;      /* align left edge with intro text */
+}
+
+/* Apply: icons row layout and gaps */
+.intro .intro__icons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--intro-icons-gap);
+  margin-top: var(--intro-icons-top-gap);
+  align-self: flex-start;      /* align left with the text block */
+  padding: 0;
+}
+
+/* Apply: icon image size */
+.intro .intro__icon img.social-icon {
+  width: var(--intro-icon-size);
+  height: var(--intro-icon-size);
+  display: block;
+}
+
+/* Apply: icon label typography (revealed on hover) */
+.intro .intro__icon .label {
+  font-family: var(--intro-label-family);
+  font-size: var(--intro-label-size);
+  font-weight: var(--intro-label-weight);
+  font-style: var(--intro-label-style);
+  color: var(--intro-label-color);
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+  margin-top: 6px;
+}
+
+
+
+/* Intro CTA: per-icon sizes, image-aligned gaps, label overlay (intro-only) */
+.intro {
+  /* tweak once */
+  --intro-icons-gap: 32px;        /* horizontal gap between icons */
+  --intro-icons-top-gap: 8px;    /* gap between “Let’s connect!” and icons */
+  --intro-label-offset: 8px;      /* vertical offset below image for label appearance */
+
+  /* per-icon image sizes (edit each independently) */
+  --icon-size-resume: 40px;
+  --icon-size-linkedin: 40px;
+  --icon-size-github: 40px;
+  --icon-size-email: 42px;
+}
+
+/* row layout: align to intro text left edge; gaps based on image boxes */
+.intro .intro__icons {
+  display: flex;
+  align-items: flex-start;           /* align to top of image boxes */
+  justify-content: flex-start;
+  gap: var(--intro-icons-gap);
+  margin-top: var(--intro-icons-top-gap);
+  align-self: flex-start;            /* align with left edge of intro text */
+  padding: 0;
+}
+
+/* each icon’s box = exactly the image size; label is absolutely positioned */
+.intro .intro__icon {
+  position: relative;
+  display: inline-block !important;  /* override older inline-flex */
+  width: var(--icon-size, 28px);
+  margin: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* per-icon size mapping via data-icon */
+.intro .intro__icon[data-icon="resume"]   { --icon-size: var(--icon-size-resume); }
+.intro .intro__icon[data-icon="linkedin"] { --icon-size: var(--icon-size-linkedin); }
+.intro .intro__icon[data-icon="github"]   { --icon-size: var(--icon-size-github); }
+.intro .intro__icon[data-icon="email"]    { --icon-size: var(--icon-size-email); }
+
+/* image strictly uses the per-icon size */
+.intro .intro__icon img.social-icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  display: block;
+  transition: transform .2s ease;
+}
+
+/* label does NOT affect layout width; appears below image on hover */
+.intro .intro__icon .label {
+  position: absolute;
+  left: 0;
+  top: calc(var(--icon-size) + var(--intro-label-offset));
+  white-space: nowrap;
+  font-family: var(--intro-label-family, "SF Pro Text", system-ui, -apple-system, sans-serif);
+  font-size: var(--intro-label-size, 0.85rem);
+  font-weight: var(--intro-label-weight, 700);
+  font-style: var(--intro-label-style, normal);
+  color: var(--intro-label-color, #222325);
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+  margin: 0;
+}
+
+/* micro-interactions */
+.intro .intro__icon:hover img.social-icon,
+.intro .intro__icon:focus img.social-icon {
+  transform: translateY(-4px);
+}
+.intro .intro__icon:hover .label,
+.intro .intro__icon:focus .label {
+  opacity: 1;
+  transform: translateY(2px);
+}
+
+/* dark mode label color override (optional) */
+html.night .intro .intro__icon .label {
+  color: var(--intro-label-color, #F6F5F7);
+}
+
+
+
+/* Intro headshot size (desktop + mobile) */
+.intro { 
+  --intro-photo-size: 560px;    /* desktop/tablet size */
+}
+
+/* ===== RESPONSIVE INTRO SECTION ===== */
+/* Desktop default sizes already defined in the intro section above */
+
+/* Full desktop (large monitors) */
+@media screen and (min-width: 1280px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 2.4rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 2.4rem;      /* H2 tagline */
+    --intro-contact-size: 2.4rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+    
+    /* Icon sizes */
+    --icon-size-resume: 40px;
+    --icon-size-linkedin: 40px;
+    --icon-size-github: 40px;
+    --icon-size-email: 40px;
+    
+    /* Spacing */
+    --intro-icons-gap: 32px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Medium desktop (1200px - 1279px) */
+@media screen and (max-width: 1279px) and (min-width: 1025px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 2rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 2rem;      /* H2 tagline */
+    --intro-contact-size: 2rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+    
+    /* Icon sizes */
+    --icon-size-resume: 36px;
+    --icon-size-linkedin: 36px;
+    --icon-size-github: 36px;
+    --icon-size-email: 36px;
+    
+    /* Spacing */
+    --intro-icons-gap: 28px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Large tablets */
+@media screen and (max-width: 1024px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 1.6rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 1.6rem;      /* H2 tagline */
+    --intro-contact-size: 1.6rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+    
+    /* Icon sizes */
+    --icon-size-resume: 32px;
+    --icon-size-linkedin: 32px;
+    --icon-size-github: 32px;
+    --icon-size-email: 32px;
+
+    /* Spacing */
+    --intro-icons-gap: 24px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Small tablets / iPad */
+@media screen and (max-width: 768px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 1.6rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 1.6rem;      /* H2 tagline */
+    --intro-contact-size: 1.6rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+    
+    /* Icon sizes */
+    --icon-size-resume: 32px;
+    --icon-size-linkedin: 32px;
+    --icon-size-github: 32px;
+    --icon-size-email: 32px;
+
+    /* Spacing */
+    --intro-icons-gap: 24px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Large phones */
+@media screen and (max-width: 480px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 1.6rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 1.6rem;      /* H2 tagline */
+    --intro-contact-size: 1.6rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+    
+    /* Icon sizes */
+    --icon-size-resume: 32px;
+    --icon-size-linkedin: 32px;
+    --icon-size-github: 32px;
+    --icon-size-email: 32px;
+
+    /* Spacing */
+    --intro-icons-gap: 24px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Small phones */
+@media screen and (max-width: 360px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 1.6rem;        /* H1 "Hello!" */
+    --intro-tagline-size: 1.6rem;      /* H2 tagline */
+    --intro-contact-size: 1.6rem;      /* H3 "Let's connect!" */
+    --intro-label-size: 1.4rem;        /* Icon labels on hover */
+
+    /* Icon sizes */
+    --icon-size-resume: 32px;
+    --icon-size-linkedin: 32px;
+    --icon-size-github: 32px;
+    --icon-size-email: 32px;
+    
+    /* Spacing */
+    --intro-icons-gap: 24px;           /* Less horizontal space between icons */
+    --intro-icons-top-gap: 8px;        /* gap between "Let's connect!" and icons */
+    --intro-label-offset: 8px;
+  }
+}
+
+/* Short screens (600px-700px tall - laptops, landscape tablets) */
+@media screen and (max-height: 720px) {
+  .intro {
+    /* Text sizes */
+    --intro-hello-size: 1.6rem;
+    --intro-tagline-size: 1.6rem;
+    --intro-contact-size: 1.6rem;
+    --intro-label-size: 1.4rem;
+    
+    /* Photo and icon sizes */
+    --intro-photo-size: 340px;
+    --icon-size-resume: 32px;
+    --icon-size-linkedin: 32px;
+    --icon-size-github: 32px;
+    --icon-size-email: 32px;
+
+    /* Spacing */
+    --intro-block-gap: 16px;
+    --intro-icons-gap: 24px;
+    
+    /* Layout adjustments */
+    min-height: auto !important;
+    height: auto !important;
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+  
+  /* Ensure proper spacing between intro elements */
+  .intro .intro__text,
+  .intro .intro__row {
+    height: auto !important;
+    gap: var(--intro-block-gap) !important;
+  }
+
+  /* Ensure this variable is actually applied to the element */
+  .intro .intro__photo {
+    width: var(--intro-photo-size) !important;
+    max-width: var(--intro-photo-size) !important;
+    min-width: 0 !important; /* Allow it to go smaller if needed */
+  }
+}
+
+
+
+/* - - - - - - - - - - - - - - - - - - - - Other code - - - - - - - - - - - - - - - - - - - - */
+
+
+
+/* Keep the date/time on one line across sections (desktop + mobile) */
+.education .job__time,
+.internship .job__time,
+.awards .job__time,
+.leadership .job__time {
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
+  hyphens: none !important;
+}
